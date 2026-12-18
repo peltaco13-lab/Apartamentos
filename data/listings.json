@@ -1,9 +1,9 @@
 {
   "meta": {
     "version": 4,
-    "updated_at": "2026-12-18T06:35:59+00:00",
+    "updated_at": "2026-12-18T13:53:21+00:00",
     "price_policy": "no_fixed_cap",
-    "total": 281,
+    "total": 255,
     "source_count": 12,
     "automated_source_count": 10,
     "sources": [
@@ -15,7 +15,7 @@
         "ok": true,
         "found": 21,
         "errors": [],
-        "last_checked": "2026-12-18T06:35:59+00:00",
+        "last_checked": "2026-12-18T13:53:21+00:00",
         "skipped": false,
         "manual_urls": [
           "https://www.fincaraiz.com.co/arriendo/apartamentos/cali/valle-del-cauca"
@@ -29,7 +29,7 @@
         "ok": true,
         "found": 28,
         "errors": [],
-        "last_checked": "2026-12-18T06:35:59+00:00",
+        "last_checked": "2026-12-18T13:53:21+00:00",
         "skipped": false,
         "manual_urls": [
           "https://www.ciencuadras.com/arriendo/cali/cali/apartamento"
@@ -43,7 +43,7 @@
         "ok": true,
         "found": 0,
         "errors": [],
-        "last_checked": "2026-12-18T06:35:59+00:00",
+        "last_checked": "2026-12-18T13:53:21+00:00",
         "skipped": false,
         "manual_urls": [
           "https://listado.mercadolibre.com.co/apartamentos-en-arriendo-cali"
@@ -72,7 +72,7 @@
         "found": 0,
         "errors": [],
         "last_checked": "2026-12-18T06:35:59+00:00",
-        "skipped": false,
+        "skipped": true,
         "manual_urls": [
           "https://arriendo.com/co/apartamentos/cali/"
         ]
@@ -88,7 +88,7 @@
           "https://www.unisa.com.co/inmuebles/g/arriendo/t/apartamentos/c/cali/: HTTPError"
         ],
         "last_checked": "2026-12-18T06:35:59+00:00",
-        "skipped": false,
+        "skipped": true,
         "manual_urls": [
           "https://www.unisa.com.co/inmuebles/g/arriendo/t/apartamentos/c/cali/"
         ]
@@ -102,7 +102,7 @@
         "found": 0,
         "errors": [],
         "last_checked": "2026-12-18T06:35:59+00:00",
-        "skipped": false,
+        "skipped": true,
         "manual_urls": [
           "https://bienco.com.co/inmuebles/arriendo"
         ]
@@ -117,8 +117,8 @@
         "errors": [
           "https://www.aycinmobiliarios.com/busqueda/pagina/1/gestion/arriendo: ConnectionError"
         ],
-        "last_checked": "2026-12-18T00:38:18+00:00",
-        "skipped": true,
+        "last_checked": "2026-12-18T13:53:21+00:00",
+        "skipped": false,
         "manual_urls": [
           "https://www.aycinmobiliarios.com/busqueda/pagina/1/gestion/arriendo"
         ]
@@ -133,8 +133,8 @@
         "errors": [
           "https://www.metroredinmobiliariacali.com.co/: ConnectionError"
         ],
-        "last_checked": "2026-12-18T00:38:18+00:00",
-        "skipped": true,
+        "last_checked": "2026-12-18T13:53:21+00:00",
+        "skipped": false,
         "manual_urls": [
           "https://www.metroredinmobiliariacali.com.co/"
         ]
@@ -162,7 +162,7 @@
         "found": 0,
         "errors": [],
         "last_checked": "2026-12-18T06:35:59+00:00",
-        "skipped": false,
+        "skipped": true,
         "manual_urls": [
           "https://www.nuroa.com.co/arriendo/apartamento-cali"
         ]
@@ -178,7 +178,7 @@
           "https://www.yumblin.com/co/clasificados/galeria/colombia/valle-del-cauca/cali/arriendo/apartamentos: HTTPError"
         ],
         "last_checked": "2026-12-18T06:35:59+00:00",
-        "skipped": false,
+        "skipped": true,
         "manual_urls": [
           "https://www.yumblin.com/co/clasificados/galeria/colombia/valle-del-cauca/cali/arriendo/apartamentos"
         ]
@@ -186,34 +186,6 @@
     ]
   },
   "listings": [
-    {
-      "id": "693951bc215db1ba",
-      "source": "Yumblin",
-      "url": "https://www.yumblin.com/co/clasificados/detalle/alquiler-apartamento-refugio-360505",
-      "title": "ALQUILER APARTAMENTO REFUGIO",
-      "description": "ALQUILER APARTAMENTO REFUGIO Carrera 66 2B-51 Apto 301 B CR Sol del Sur, Cali, Valle del Cauca, Colombia Apartamentos Arriendo 2 habitaciones bed 1 baño shower 1 cochera drive_eta 55 m² fullscreen 55 m² cubiertos straighten Gastos comunes: COP $ 340.000 Alquiler de apartamento con excelente ubicación sobre toda la cra.66 con 2B, muy iluminado, fresco, cerca de la universidad Santiago de Cali, son 55 m2 distribuidos en sala - comedor, cocina zona de oficios, baño, dos habitaciones amplias con closet, parqueadero pro",
-      "property_type": "Apartamento",
-      "zone": "Cali (zona por confirmar)",
-      "macro_zone": "Otra zona de Cali",
-      "price": 340000,
-      "bedrooms": 2,
-      "bathrooms": 1,
-      "area_m2": 55,
-      "parking": null,
-      "first_seen": "2026-12-04T08:37:43+00:00",
-      "last_seen": "2026-12-04T08:37:43+00:00",
-      "stale": false,
-      "links": [
-        {
-          "source": "Yumblin",
-          "url": "https://www.yumblin.com/co/clasificados/detalle/alquiler-apartamento-refugio-360505"
-        }
-      ],
-      "sources": [
-        "Yumblin"
-      ],
-      "source_count": 1
-    },
     {
       "id": "60424ef94acd522d",
       "source": "A&C Inmobiliarios",
@@ -474,7 +446,7 @@
       "area_m2": 60,
       "parking": 1,
       "first_seen": "2026-12-09T20:59:19+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -820,7 +792,7 @@
       "area_m2": 65,
       "parking": 1,
       "first_seen": "2026-12-02T10:54:20+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -848,7 +820,7 @@
       "area_m2": 60,
       "parking": null,
       "first_seen": "2026-12-18T06:35:59+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -876,7 +848,7 @@
       "area_m2": 30,
       "parking": 1,
       "first_seen": "2026-11-27T09:40:59+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -945,7 +917,7 @@
       "area_m2": 60,
       "parking": 2,
       "first_seen": "2026-11-28T02:41:01+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -955,34 +927,6 @@
       ],
       "sources": [
         "Ciencuadras"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "6cbe5b3c77d0e85a",
-      "source": "Yumblin",
-      "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-bolivariano-norte-1630274",
-      "title": "Apartamento en arriendo Bolivariano, Norte",
-      "description": "COP $ 950.000 Apartamento en arriendo Bolivariano, Norte Bolivariano, Cali, Valle del Cauca, Colombia Apartamentos Arriendo 1 habitación bed 1 baño shower 50 m² fullscreen Gespron alquila hermoso aparta estudio, ubicado en cuarto piso con terraza, en el barrio Bueno Madrid al Norte de la ciudad, consta de una amplia alcoba con closet de piso a techo, iluminación natural, sala comedor, cocina semintegral a gas propano, Cuenta con una terraza amplia con zona de oficios, sin parqueadero, servicios incluidos de acueduc",
-      "property_type": "Apartamento",
-      "zone": "Cali (zona por confirmar)",
-      "macro_zone": "Otra zona de Cali",
-      "price": 950000,
-      "bedrooms": null,
-      "bathrooms": 1,
-      "area_m2": 50,
-      "parking": null,
-      "first_seen": "2026-12-04T08:37:43+00:00",
-      "last_seen": "2026-12-04T08:37:43+00:00",
-      "stale": false,
-      "links": [
-        {
-          "source": "Yumblin",
-          "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-bolivariano-norte-1630274"
-        }
-      ],
-      "sources": [
-        "Yumblin"
       ],
       "source_count": 1
     },
@@ -1034,7 +978,7 @@
       "area_m2": 50,
       "parking": null,
       "first_seen": "2026-12-08T20:27:47+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -1062,7 +1006,7 @@
       "area_m2": 55,
       "parking": 1,
       "first_seen": "2026-11-25T12:56:22+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -1072,34 +1016,6 @@
       ],
       "sources": [
         "Ciencuadras"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "6f24aea067e163fe",
-      "source": "Yumblin",
-      "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-cascajal-sur-1630667",
-      "title": "Apartamento en arriendo Cascajal, Sur",
-      "description": "COP $ 1.020.000 Apartamento en arriendo Cascajal, Sur Cascajal, Cali, Valle del Cauca, Colombia Apartamentos Arriendo 2 habitaciones bed 1 baño shower 65 m² fullscreen Gespron Inmobiliaria alquila hermoso apartamento ubicado en el conjunto residencial Las Heliconias, en el sector Encanto del Valle. Ubicado en CUARTO PISO sin ascensor. Dispone de una amplia e iluminada sala-comedor, cocina con estufa de cuatro boquillas y barra en cuarzo, Cuenta con dos habitaciones, una de ellas con clóset en madera, baño social co",
-      "property_type": "Apartamento",
-      "zone": "Cali (zona por confirmar)",
-      "macro_zone": "Otra zona de Cali",
-      "price": 1020000,
-      "bedrooms": 2,
-      "bathrooms": 1,
-      "area_m2": 65,
-      "parking": null,
-      "first_seen": "2026-12-04T08:37:43+00:00",
-      "last_seen": "2026-12-04T08:37:43+00:00",
-      "stale": false,
-      "links": [
-        {
-          "source": "Yumblin",
-          "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-cascajal-sur-1630667"
-        }
-      ],
-      "sources": [
-        "Yumblin"
       ],
       "source_count": 1
     },
@@ -1118,7 +1034,7 @@
       "area_m2": 50,
       "parking": null,
       "first_seen": "2026-11-30T22:36:12+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -1146,7 +1062,7 @@
       "area_m2": 60,
       "parking": 1,
       "first_seen": "2026-08-16T20:39:35+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -1187,7 +1103,7 @@
       "area_m2": 60,
       "parking": 2,
       "first_seen": "2026-08-16T20:39:35+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -1215,7 +1131,7 @@
       "area_m2": 80,
       "parking": 1,
       "first_seen": "2026-12-05T00:58:16+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -1243,7 +1159,7 @@
       "area_m2": 56,
       "parking": 2,
       "first_seen": "2026-11-13T16:24:46+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -1253,118 +1169,6 @@
       ],
       "sources": [
         "Ciencuadras"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "89f32a5da13463cb",
-      "source": "Yumblin",
-      "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-melendez-sur-1630226",
-      "title": "Apartamento en arriendo Meléndez, Sur",
-      "description": "COP $ 1.400.000 Apartamento en arriendo Meléndez, Sur Meléndez, Cali, Valle del Cauca, Colombia Apartamentos Arriendo 3 habitaciones bed 2 baños shower 55 m² fullscreen Se alquila apartamento con acabados en madera clásica con una excelente distribución En un piso 3, consta de sala comedor balcón cocina zona oficios baño auxiliar tres habitaciones la principal con baño privado. El conjunto cuenta con parqueadero comunitario piscina para niños adultos salón social y zona infantil Ver anuncio",
-      "property_type": "Apartamento",
-      "zone": "Cali (zona por confirmar)",
-      "macro_zone": "Otra zona de Cali",
-      "price": 1400000,
-      "bedrooms": 3,
-      "bathrooms": 2,
-      "area_m2": 55,
-      "parking": null,
-      "first_seen": "2026-12-04T08:37:43+00:00",
-      "last_seen": "2026-12-04T08:37:43+00:00",
-      "stale": false,
-      "links": [
-        {
-          "source": "Yumblin",
-          "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-melendez-sur-1630226"
-        }
-      ],
-      "sources": [
-        "Yumblin"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "99866db42958980c",
-      "source": "Yumblin",
-      "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-santa-monica-norte-1630702",
-      "title": "Apartamento en arriendo Santa Mónica, Norte",
-      "description": "COP $ 1.400.000 Apartamento en arriendo Santa Mónica, Norte Santa Mónica, Cali, Valle del Cauca, Colombia Apartamentos Arriendo 2 habitaciones bed 1 baño shower 58 m² fullscreen WED 129068 ¡Apartamento en arriendo en el Conjunto Residencial Heliconias – Vía Puerto Tejada! Se ofrece en arrendamiento acogedor apartamento ubicado en el Conjunto Residencial Heliconias, sobre la vía Puerto Tejada. El inmueble cuenta con dos habitaciones, un baño, sala-comedor, cocina totalmente remodelada y equipada, además de una práct",
-      "property_type": "Apartamento",
-      "zone": "Santa Mónica",
-      "macro_zone": "Norte",
-      "price": 1400000,
-      "bedrooms": 2,
-      "bathrooms": 1,
-      "area_m2": 58,
-      "parking": null,
-      "first_seen": "2026-12-04T08:37:43+00:00",
-      "last_seen": "2026-12-04T08:37:43+00:00",
-      "stale": false,
-      "links": [
-        {
-          "source": "Yumblin",
-          "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-santa-monica-norte-1630702"
-        }
-      ],
-      "sources": [
-        "Yumblin"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "3ac81b48665fe568",
-      "source": "Yumblin",
-      "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-calle-42-ciudad-2000-comuna-16-cali-ciudad-cali-sur-valle-del-cauca-rap-pacifico-760025-colombia-1630222",
-      "title": "Apartamento en arriendo Calle 42, Ciudad 2000, Comuna 16, Cali Ciudad, Cali, Sur, Valle Del Cauca, Rap Pacífico, 760025, Colombia",
-      "description": "COP $ 1.450.000 Apartamento en arriendo Calle 42, Ciudad 2000, Comuna 16, Cali Ciudad, Cali, Sur, Valle Del Cauca, Rap Pacífico, 760025, Colombia Calle 42, Cali, Valle del Cauca, Colombia Apartamentos Arriendo 2 habitaciones bed 1 baño shower 55 m² fullscreen APARTAMENTO EN ALQUILER – CIUDAD 2000, SECTOR VILLA MAGNA Se alquila cómodo apartamento ubicado en el barrio Ciudad 2000, sector Villa Magna, ideal para quienes buscan un espacio funcional y acogedor en una zona residencial de Cali. Características del inmuebl",
-      "property_type": "Apartamento",
-      "zone": "Cali (zona por confirmar)",
-      "macro_zone": "Otra zona de Cali",
-      "price": 1450000,
-      "bedrooms": 2,
-      "bathrooms": 1,
-      "area_m2": 55,
-      "parking": null,
-      "first_seen": "2026-12-04T08:37:43+00:00",
-      "last_seen": "2026-12-04T08:37:43+00:00",
-      "stale": false,
-      "links": [
-        {
-          "source": "Yumblin",
-          "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-calle-42-ciudad-2000-comuna-16-cali-ciudad-cali-sur-valle-del-cauca-rap-pacifico-760025-colombia-1630222"
-        }
-      ],
-      "sources": [
-        "Yumblin"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "6ceb81781de0391c",
-      "source": "Yumblin",
-      "url": "https://www.yumblin.com/co/clasificados/detalle/piso-para-alquiler-en-calle-60-bis-108-90-cali-valle-del-cauca-colombia-cali-colombia-1767528",
-      "title": "Piso para alquiler en Calle 60 Bis #108-90, Cali, Valle del Cauca, Colombia (Cali, Colombia)",
-      "description": "COP $ 1.450.000 Piso para alquiler en Calle 60 Bis #108-90, Cali, Valle del Cauca, Colombia (Cali, Colombia) Calle 60 Bis #108-90, Cali, Valle del Cauca, Colombia, Cali, Valle del Cauca, Colombia Apartamentos Arriendo 2 habitaciones bed 1 baño shower 60 m² fullscreen 60 m² cubiertos straighten Disfruta de la comodidad y el confort que ofrece este amplio apartamento de 75 m², ubicado en el séptimo piso del Conjunto Residencial Rosales, en el sector de Parque Vivero, Cali. El inmueble cuenta con habitaciones con clós",
-      "property_type": "Apartamento",
-      "zone": "Cali (zona por confirmar)",
-      "macro_zone": "Otra zona de Cali",
-      "price": 1450000,
-      "bedrooms": 2,
-      "bathrooms": 1,
-      "area_m2": 60,
-      "parking": null,
-      "first_seen": "2026-12-04T08:37:43+00:00",
-      "last_seen": "2026-12-04T08:37:43+00:00",
-      "stale": false,
-      "links": [
-        {
-          "source": "Yumblin",
-          "url": "https://www.yumblin.com/co/clasificados/detalle/piso-para-alquiler-en-calle-60-bis-108-90-cali-valle-del-cauca-colombia-cali-colombia-1767528"
-        }
-      ],
-      "sources": [
-        "Yumblin"
       ],
       "source_count": 1
     },
@@ -1383,7 +1187,7 @@
       "area_m2": 65,
       "parking": 2,
       "first_seen": "2026-11-09T17:29:58+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -1411,7 +1215,7 @@
       "area_m2": 56,
       "parking": 2,
       "first_seen": "2026-08-16T20:39:35+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -1448,7 +1252,7 @@
       "area_m2": 65,
       "parking": 2,
       "first_seen": "2026-08-16T20:39:35+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -1481,7 +1285,7 @@
       "area_m2": 70,
       "parking": 1,
       "first_seen": "2026-11-07T10:10:06+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -1509,7 +1313,7 @@
       "area_m2": 68,
       "parking": 2,
       "first_seen": "2026-11-21T02:15:21+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -1537,7 +1341,7 @@
       "area_m2": 60,
       "parking": 2,
       "first_seen": "2026-11-27T09:40:59+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -1547,62 +1351,6 @@
       ],
       "sources": [
         "Ciencuadras"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "90d2ddd6e62d76b5",
-      "source": "Yumblin",
-      "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-valle-del-lili-sur-1630267",
-      "title": "Apartamento en arriendo Valle Del Lili, Sur",
-      "description": "COP $ 1.520.000 Apartamento en arriendo Valle Del Lili, Sur Valle del Lili, Cali, Valle del Cauca, Colombia Apartamentos Arriendo 2 habitaciones bed 2 baños shower 60 m² fullscreen Gespron alquila apartamento en el sur de la ciudad en Cali, Conjunto residencial FORTEMADEIRO primer piso, con ascensor, El apartamento consta de sala comedor bastante amplio con perfecto balcón para tardear y tomar el té, con visual al interior del conjunto, cocina semintegral con muebles superior e inferior en madera, gabinete y extrac",
-      "property_type": "Apartamento",
-      "zone": "Valle del Lili",
-      "macro_zone": "Sur",
-      "price": 1520000,
-      "bedrooms": 2,
-      "bathrooms": 2,
-      "area_m2": 60,
-      "parking": null,
-      "first_seen": "2026-12-04T08:37:43+00:00",
-      "last_seen": "2026-12-04T08:37:43+00:00",
-      "stale": false,
-      "links": [
-        {
-          "source": "Yumblin",
-          "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-valle-del-lili-sur-1630267"
-        }
-      ],
-      "sources": [
-        "Yumblin"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "5764e601ae272722",
-      "source": "Yumblin",
-      "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-parcelaciones-pance-sur-1630237",
-      "title": "Apartamento en arriendo Parcelaciones Pance, Sur",
-      "description": "COP $ 1.530.000 Apartamento en arriendo Parcelaciones Pance, Sur Parcelaciones Pance, Cali, Valle del Cauca, Colombia Apartamentos Arriendo 2 habitaciones bed 2 baños shower 55 m² fullscreen UNISA INMOBILIARIA ALQUILA hermoso apartamento en piso 12, ubicado al Sur de Cali, barrio Kachipay, sector rodeado por zonas verdes, fácil acceso a transporte público, cerca de las universidades, colegios, centros comerciales y clínicas. cuenta con un area de 55 m2, este apto cuenta con 2 habitaciones la principal con baño, sal",
-      "property_type": "Apartamento",
-      "zone": "Cachipay / Kachipay",
-      "macro_zone": "Sur",
-      "price": 1530000,
-      "bedrooms": 2,
-      "bathrooms": 2,
-      "area_m2": 55,
-      "parking": null,
-      "first_seen": "2026-12-04T08:37:43+00:00",
-      "last_seen": "2026-12-04T08:37:43+00:00",
-      "stale": false,
-      "links": [
-        {
-          "source": "Yumblin",
-          "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-parcelaciones-pance-sur-1630237"
-        }
-      ],
-      "sources": [
-        "Yumblin"
       ],
       "source_count": 1
     },
@@ -1621,7 +1369,7 @@
       "area_m2": 65,
       "parking": 2,
       "first_seen": "2026-12-17T21:13:49+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -1633,39 +1381,6 @@
         "Ciencuadras"
       ],
       "source_count": 1
-    },
-    {
-      "id": "11eac85b8a0019f0",
-      "source": "Yumblin",
-      "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-brisas-del-limonar-sur-1630467",
-      "title": "Apartamento en arriendo Brisas Del Limonar, Sur",
-      "description": "COP $ 1.600.000 Apartamento en arriendo Brisas Del Limonar, Sur Brisas del Limonar, Cali, Valle del Cauca, Colombia Apartamentos Arriendo 2 habitaciones bed 2 baños shower 65 m² fullscreen Se arrienda apartamento de 65 m en el Conjunto Residencial K-108 Nogal, en Bochalema, al sur de Cali, en un sexto piso con buena vista y mucha luz natural. Tiene sala-comedor con balcón y aire acondicionado, dos habitaciones con clóset la principal con baño privado, un estudio o sala de TV que se puede usar como tercera alcoba, b",
-      "property_type": "Apartamento",
-      "zone": "Bochalema",
-      "macro_zone": "Sur",
-      "price": 1600000,
-      "bedrooms": 2,
-      "bathrooms": 2,
-      "area_m2": 65,
-      "parking": null,
-      "first_seen": "2026-11-05T20:40:11+00:00",
-      "last_seen": "2026-12-04T08:37:43+00:00",
-      "stale": false,
-      "links": [
-        {
-          "source": "Yumblin",
-          "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-brisas-del-limonar-sur-1630467"
-        },
-        {
-          "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bochalema-cali/194508482"
-        }
-      ],
-      "sources": [
-        "FincaRaíz",
-        "Yumblin"
-      ],
-      "source_count": 2
     },
     {
       "id": "acaeee5ea387ba53",
@@ -1682,7 +1397,7 @@
       "area_m2": 60,
       "parking": 1,
       "first_seen": "2026-11-15T09:26:51+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -1710,7 +1425,7 @@
       "area_m2": 65,
       "parking": null,
       "first_seen": "2026-12-16T01:12:19+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -1738,7 +1453,7 @@
       "area_m2": 55,
       "parking": null,
       "first_seen": "2026-12-16T01:12:19+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -1748,34 +1463,6 @@
       ],
       "sources": [
         "FincaRaíz"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "a654b0f48b9d7307",
-      "source": "Yumblin",
-      "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-nueva-tequendama-oeste-1630666",
-      "title": "Apartamento en arriendo Nueva Tequendama, Oeste",
-      "description": "COP $ 1.600.000 Apartamento en arriendo Nueva Tequendama, Oeste Nueva Tequendama, Cali, Valle del Cauca, Colombia Apartamentos Arriendo 1 habitación bed 1 baño shower 45 m² fullscreen ¡APARTAESTUDIO EN ARRIENDO EN NUEVA TEQUENDAMA! Excelente oportunidad para quienes buscan comodidad, practicidad y un espacio acogedor para vivir. Se ofrece en arrendamiento agradable aparta estudio de 45 m², ubicado en el barrio Nueva Tequendama, con una distribución funcional que permite disfrutar de cada espacio. El inmueble cuenta",
-      "property_type": "Apartaestudio",
-      "zone": "Cali (zona por confirmar)",
-      "macro_zone": "Otra zona de Cali",
-      "price": 1600000,
-      "bedrooms": null,
-      "bathrooms": 1,
-      "area_m2": 45,
-      "parking": null,
-      "first_seen": "2026-12-04T08:37:43+00:00",
-      "last_seen": "2026-12-04T08:37:43+00:00",
-      "stale": false,
-      "links": [
-        {
-          "source": "Yumblin",
-          "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-nueva-tequendama-oeste-1630666"
-        }
-      ],
-      "sources": [
-        "Yumblin"
       ],
       "source_count": 1
     },
@@ -1794,7 +1481,7 @@
       "area_m2": 67,
       "parking": 2,
       "first_seen": "2026-11-21T02:15:21+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -1855,7 +1542,7 @@
       "area_m2": 65,
       "parking": 2,
       "first_seen": "2026-12-17T21:13:49+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -1883,7 +1570,7 @@
       "area_m2": 104,
       "parking": 2,
       "first_seen": "2026-11-23T21:26:04+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -1911,7 +1598,7 @@
       "area_m2": 64,
       "parking": 2,
       "first_seen": "2026-12-15T05:08:36+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -1939,7 +1626,7 @@
       "area_m2": 63,
       "parking": 2,
       "first_seen": "2026-12-04T17:58:44+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -1967,7 +1654,7 @@
       "area_m2": 60,
       "parking": null,
       "first_seen": "2026-12-18T06:35:59+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -2014,34 +1701,6 @@
       "source_count": 2
     },
     {
-      "id": "e08d9d3cb53bcf5a",
-      "source": "Yumblin",
-      "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-el-refugio-oeste-1630201",
-      "title": "Apartamento en arriendo El Refugio, Oeste",
-      "description": "COP $ 1.800.000 Apartamento en arriendo El Refugio, Oeste El Refugio, Cali, Valle del Cauca, Colombia Apartamentos Arriendo 1 habitación bed 1 baño shower 39 m² fullscreen web: 220724 APARTAESTUDIO EN ARRIENDO Vive en un espacio moderno, acogedor y funcional en el exclusivo sector del barrio El Refugio. Este aparta-estudio, ubicado en el piso 15, ofrece un diseño contemporáneo con excelentes acabados y una distribución que aprovecha cada espacio para brindarte comodidad y practicidad. Cuenta amplia cocina integral ",
-      "property_type": "Apartaestudio",
-      "zone": "Cali (zona por confirmar)",
-      "macro_zone": "Otra zona de Cali",
-      "price": 1800000,
-      "bedrooms": null,
-      "bathrooms": 1,
-      "area_m2": 39,
-      "parking": null,
-      "first_seen": "2026-12-04T08:37:43+00:00",
-      "last_seen": "2026-12-04T08:37:43+00:00",
-      "stale": false,
-      "links": [
-        {
-          "source": "Yumblin",
-          "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-el-refugio-oeste-1630201"
-        }
-      ],
-      "sources": [
-        "Yumblin"
-      ],
-      "source_count": 1
-    },
-    {
       "id": "c25df52694b02957",
       "source": "Ciencuadras",
       "url": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-urbanizacion-ciudad-jardin-cali-3913205",
@@ -2056,7 +1715,7 @@
       "area_m2": 55,
       "parking": 2,
       "first_seen": "2026-11-27T09:40:59+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -2084,7 +1743,7 @@
       "area_m2": 60,
       "parking": 2,
       "first_seen": "2026-12-13T02:55:15+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -2112,7 +1771,7 @@
       "area_m2": 60,
       "parking": null,
       "first_seen": "2026-11-28T20:03:03+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -2140,7 +1799,7 @@
       "area_m2": 50,
       "parking": null,
       "first_seen": "2026-12-18T06:35:59+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -2168,7 +1827,7 @@
       "area_m2": 46,
       "parking": null,
       "first_seen": "2026-12-18T06:35:59+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -2178,146 +1837,6 @@
       ],
       "sources": [
         "FincaRaíz"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "a4b8ed9bc1271dc3",
-      "source": "Yumblin",
-      "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-miraflores-oeste-1630431",
-      "title": "Apartamento en arriendo Miraflores, Oeste",
-      "description": "COP $ 2.020.000 Apartamento en arriendo Miraflores, Oeste Miraflores, Cali, Valle del Cauca, Colombia Apartamentos Arriendo 1 habitación bed 1 baño shower 40 m² fullscreen Gespron inmobiliaria alquila apartaestudio en el edificio Vita Habitare, una excelente opción para quienes buscan un espacio moderno, funcional y con buenas zonas comunes. El inmueble cuenta con una habitación amplia con balcón y agradable vista a la ciudad, closet en madera y piso en cerámica tipo madera, cocina integral equipada con estufa de d",
-      "property_type": "Apartaestudio",
-      "zone": "Miraflores",
-      "macro_zone": "Oeste",
-      "price": 2020000,
-      "bedrooms": null,
-      "bathrooms": 1,
-      "area_m2": 40,
-      "parking": null,
-      "first_seen": "2026-12-04T08:37:43+00:00",
-      "last_seen": "2026-12-04T08:37:43+00:00",
-      "stale": false,
-      "links": [
-        {
-          "source": "Yumblin",
-          "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-miraflores-oeste-1630431"
-        }
-      ],
-      "sources": [
-        "Yumblin"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "d6dfcee4d0e0fa79",
-      "source": "Yumblin",
-      "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-prados-del-norte-norte-1630524",
-      "title": "Apartamento en arriendo Prados Del Norte, Norte",
-      "description": "COP $ 2.200.000 Apartamento en arriendo Prados Del Norte, Norte Prados del Norte, Cali, Valle del Cauca, Colombia Apartamentos Arriendo 1 habitación bed 1 baño shower 30 m² fullscreen UNISA INMOBILIARIA ALQUILA cómodo aparta estudio, ubicado en quinto piso. Conjunto CHIPICHAPE LIVING con vista externa. Cuenta con acogedores espacios, amplio balcón que brinda excelente iluminación y ventilación natural, aire acondicionado, calentador, una habitación, baño completo y cocina equipada con estufa y campana extractora. E",
-      "property_type": "Apartamento",
-      "zone": "Chipichape",
-      "macro_zone": "Norte",
-      "price": 2200000,
-      "bedrooms": null,
-      "bathrooms": 1,
-      "area_m2": 30,
-      "parking": null,
-      "first_seen": "2026-12-04T08:37:43+00:00",
-      "last_seen": "2026-12-04T08:37:43+00:00",
-      "stale": false,
-      "links": [
-        {
-          "source": "Yumblin",
-          "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-prados-del-norte-norte-1630524"
-        }
-      ],
-      "sources": [
-        "Yumblin"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "1f742d71785aa45e",
-      "source": "Yumblin",
-      "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-san-fernando-viejo-oeste-1630223",
-      "title": "Apartamento en arriendo San Fernando Viejo, Oeste",
-      "description": "COP $ 2.270.000 Apartamento en arriendo San Fernando Viejo, Oeste San Fernando Viejo, Cali, Valle del Cauca, Colombia Apartamentos Arriendo 1 habitación bed 1 baño shower 40 m² fullscreen Gespron inmobiliaria alquila hermoso aparta estudio para estrenar en Séptimo piso con ascensor en el Edificio Vita Habitare, consta de sala comedor. Iluminada, estufa semintegral a gas, un baño social con división en vidrio templado, una alcoba con clóset en madera, un espectacular balcón con vista panorámica, el edificio consta d",
-      "property_type": "Apartamento",
-      "zone": "San Fernando",
-      "macro_zone": "Centro",
-      "price": 2270000,
-      "bedrooms": null,
-      "bathrooms": 1,
-      "area_m2": 40,
-      "parking": null,
-      "first_seen": "2026-12-04T08:37:43+00:00",
-      "last_seen": "2026-12-04T08:37:43+00:00",
-      "stale": false,
-      "links": [
-        {
-          "source": "Yumblin",
-          "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-san-fernando-viejo-oeste-1630223"
-        }
-      ],
-      "sources": [
-        "Yumblin"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "de814aba755cfbb6",
-      "source": "Yumblin",
-      "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-valle-del-lili-sur-1630639",
-      "title": "Apartamento en arriendo Valle Del Lili, Sur",
-      "description": "COP $ 2.300.000 Apartamento en arriendo Valle Del Lili, Sur Valle del Lili, Cali, Valle del Cauca, Colombia Apartamentos Arriendo 2 habitaciones bed 2 baños shower 82 m² fullscreen Apartamento con 82 mts, ubicado en el Conjunto Residencial Madeira en el sexto piso de la torre 2 en Valle del LiLi. Cuenta con habitación principal con closet y baño, habitación auxiliar que comparte baño porque a su vez es baño social, estudio, hall de tv, sala, comedor, balcón, cocina integral abierta, zona de oficios. El conjunta cue",
-      "property_type": "Apartamento",
-      "zone": "Valle del Lili",
-      "macro_zone": "Sur",
-      "price": 2300000,
-      "bedrooms": 2,
-      "bathrooms": 2,
-      "area_m2": 82,
-      "parking": null,
-      "first_seen": "2026-12-04T08:37:43+00:00",
-      "last_seen": "2026-12-04T08:37:43+00:00",
-      "stale": false,
-      "links": [
-        {
-          "source": "Yumblin",
-          "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-valle-del-lili-sur-1630639"
-        }
-      ],
-      "sources": [
-        "Yumblin"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "49e65b161e5998d7",
-      "source": "Yumblin",
-      "url": "https://www.yumblin.com/co/clasificados/detalle/piso-para-alquiler-en-drogueria-casa-y-salud-sur-cra.-69-20-61-comuna-17-cali-valle-del-cauca-colombia-cali-colombia-1767526",
-      "title": "Piso para alquiler en Droguería casa y salud sur, Cra. 69 #20-61, Comuna 17, Cali, Valle del Cauca, Colombia (Cali, Colombia)",
-      "description": "COP $ 2.500.000 Piso para alquiler en Droguería casa y salud sur, Cra. 69 #20-61, Comuna 17, Cali, Valle del Cauca, Colombia (Cali, Colombia) Droguería casa y salud sur, Cra. 69 #20-61, Comuna 17, Cali, Valle del Cauca, Colombia, Cali, Valle del Cauca, Colombia Apartamentos Arriendo 2 habitaciones bed 2 baños shower 65 m² fullscreen 65 m² cubiertos straighten Tu nuevo hogar te espera en La Hacienda Hermoso apartamento de 65m² en Renta Iluminado y ventilado, con ️amplia sala-comedor, cocina integral abierta, ️2 habi",
-      "property_type": "Apartamento",
-      "zone": "La Hacienda",
-      "macro_zone": "Sur",
-      "price": 2500000,
-      "bedrooms": 2,
-      "bathrooms": 2,
-      "area_m2": 65,
-      "parking": null,
-      "first_seen": "2026-12-04T08:37:43+00:00",
-      "last_seen": "2026-12-04T08:37:43+00:00",
-      "stale": false,
-      "links": [
-        {
-          "source": "Yumblin",
-          "url": "https://www.yumblin.com/co/clasificados/detalle/piso-para-alquiler-en-drogueria-casa-y-salud-sur-cra.-69-20-61-comuna-17-cali-valle-del-cauca-colombia-cali-colombia-1767526"
-        }
-      ],
-      "sources": [
-        "Yumblin"
       ],
       "source_count": 1
     },
@@ -2336,7 +1855,7 @@
       "area_m2": 94,
       "parking": null,
       "first_seen": "2026-12-16T21:44:36+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -2364,7 +1883,7 @@
       "area_m2": 140,
       "parking": 3,
       "first_seen": "2026-11-02T15:53:34+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -2392,7 +1911,7 @@
       "area_m2": 70,
       "parking": null,
       "first_seen": "2026-12-15T05:08:36+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -2402,34 +1921,6 @@
       ],
       "sources": [
         "FincaRaíz"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "c3b56dd162f368d1",
-      "source": "Yumblin",
-      "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-carrera-3-oeste-bellavista-comuna-19-cali-ciudad-cali-sur-valle-del-cauca-rap-pacifico-760101-colombia-1630684",
-      "title": "Apartamento en arriendo Carrera 3 Oeste, Bellavista, Comuna 19, Cali Ciudad, Cali, Sur, Valle Del Cauca, Rap Pacífico, 760101, Colombia",
-      "description": "COP $ 3.200.000 Apartamento en arriendo Carrera 3 Oeste, Bellavista, Comuna 19, Cali Ciudad, Cali, Sur, Valle Del Cauca, Rap Pacífico, 760101, Colombia Carrera 3 oeste, Cali, Valle del Cauca, Colombia Apartamentos Arriendo 3 habitaciones bed 2 baños shower 87 m² fullscreen Alquilo apartamento, excelente estado, en Bellavista primer piso, en Unidad cerrada. De 87 metros, incluida la administración consta de tres habitaciones, la principal con baño, estudio, dos baños, cocina integral cerrada bonita zona de oficios, ",
-      "property_type": "Apartamento",
-      "zone": "Bellavista",
-      "macro_zone": "Oeste",
-      "price": 3200000,
-      "bedrooms": 3,
-      "bathrooms": 2,
-      "area_m2": 87,
-      "parking": null,
-      "first_seen": "2026-12-04T08:37:43+00:00",
-      "last_seen": "2026-12-04T08:37:43+00:00",
-      "stale": false,
-      "links": [
-        {
-          "source": "Yumblin",
-          "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-carrera-3-oeste-bellavista-comuna-19-cali-ciudad-cali-sur-valle-del-cauca-rap-pacifico-760101-colombia-1630684"
-        }
-      ],
-      "sources": [
-        "Yumblin"
       ],
       "source_count": 1
     },
@@ -2448,7 +1939,7 @@
       "area_m2": 100,
       "parking": null,
       "first_seen": "2026-12-07T21:54:46+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -2495,34 +1986,6 @@
       "source_count": 2
     },
     {
-      "id": "bdc86d308c6af521",
-      "source": "Yumblin",
-      "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-la-flora-norte-1630671",
-      "title": "Apartamento en arriendo La Flora, Norte",
-      "description": "COP $ 3.400.000 Apartamento en arriendo La Flora, Norte La Flora, Cali, Valle del Cauca, Colombia Apartamentos Arriendo 2 habitaciones bed 3 baños shower 90 m² fullscreen UNISA INMOBILIARIA ALQUILA hermoso apartamento ubicado en la mejor zona del Norte de Cali, Barrio La Flora, piso, area de 90 m2, cuenta con 2 habitaciones cada una con Vestier y baño privado, amplia sala comedor con balcón, baño social, cocina integral con barra, zona de ropas, calentador, cuarto útil, parqueadero privado en sótano. El conjunto cu",
-      "property_type": "Apartamento",
-      "zone": "La Flora",
-      "macro_zone": "Norte",
-      "price": 3400000,
-      "bedrooms": 2,
-      "bathrooms": 3,
-      "area_m2": 90,
-      "parking": null,
-      "first_seen": "2026-12-04T08:37:43+00:00",
-      "last_seen": "2026-12-04T08:37:43+00:00",
-      "stale": false,
-      "links": [
-        {
-          "source": "Yumblin",
-          "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-la-flora-norte-1630671"
-        }
-      ],
-      "sources": [
-        "Yumblin"
-      ],
-      "source_count": 1
-    },
-    {
       "id": "947b15b49371715e",
       "source": "FincaRaíz",
       "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-normandia-cali/194753817",
@@ -2537,7 +2000,7 @@
       "area_m2": 84,
       "parking": 1,
       "first_seen": "2026-12-18T06:35:59+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -2565,7 +2028,7 @@
       "area_m2": 122,
       "parking": 3,
       "first_seen": "2026-12-16T21:44:36+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -2575,34 +2038,6 @@
       ],
       "sources": [
         "Ciencuadras"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "1d1f74af143191b4",
-      "source": "Yumblin",
-      "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-san-fernando-cali-valle-del-cauca-colombia-1630207",
-      "title": "Apartamento en arriendo San Fernando, Cali, Valle Del Cauca, Colombia",
-      "description": "Apartamento en arriendo San Fernando, Cali, Valle Del Cauca, Colombia San fernando, Cali, Valle del Cauca, Colombia Apartamentos Arriendo 2 habitaciones bed 2 baños shower 87 m² fullscreen ALQUILER DE APARTAMENTO PARA ESTRENAR EN SAN FERNANDO - CR VIVERDI - PISO 4 - EXCELENTE UBICACIÓN. Área 87 m2, 4 piso con ascensor, consta de zona de oficios independiente, cocina integral equipada, sala comedor, balcón, sala de estar, baño social, 2 habitaciones, principal con baño privado, vestier y aire acondicionado, parquead",
-      "property_type": "Apartamento",
-      "zone": "San Fernando",
-      "macro_zone": "Centro",
-      "price": 4000000,
-      "bedrooms": 2,
-      "bathrooms": 2,
-      "area_m2": 87,
-      "parking": null,
-      "first_seen": "2026-12-04T08:37:43+00:00",
-      "last_seen": "2026-12-04T08:37:43+00:00",
-      "stale": false,
-      "links": [
-        {
-          "source": "Yumblin",
-          "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-san-fernando-cali-valle-del-cauca-colombia-1630207"
-        }
-      ],
-      "sources": [
-        "Yumblin"
       ],
       "source_count": 1
     },
@@ -2621,7 +2056,7 @@
       "area_m2": 126,
       "parking": 2,
       "first_seen": "2026-12-10T09:38:20+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -2649,7 +2084,7 @@
       "area_m2": 126,
       "parking": null,
       "first_seen": "2026-12-04T08:37:43+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -2677,7 +2112,7 @@
       "area_m2": 115,
       "parking": null,
       "first_seen": "2026-12-18T06:35:59+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -2687,34 +2122,6 @@
       ],
       "sources": [
         "FincaRaíz"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "09a6b8a69e064f78",
-      "source": "Yumblin",
-      "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-arboledas-norte-1630650",
-      "title": "Apartamento en arriendo Arboledas, Norte",
-      "description": "COP $ 5.000.000 Apartamento en arriendo Arboledas, Norte Arboledas, Cali, Valle del Cauca, Colombia Apartamentos Arriendo 3 habitaciones bed 5 baños shower 200 m² fullscreen Cod 129092 Bienco alquila hermoso apartamento el corazón de la Zona Oeste de Cali en el barrio Santa Rita . Consta de amplia sala, comedor con balcón que le brinda iluminación y ventilación, amplia cocina integral, área de oficios, habitación de servicio con baño privado, baño social, closet de linos, 3 habitaciones 2 con baño la principal con ",
-      "property_type": "Apartamento",
-      "zone": "Arboledas",
-      "macro_zone": "Oeste",
-      "price": 5000000,
-      "bedrooms": 3,
-      "bathrooms": 5,
-      "area_m2": 200,
-      "parking": 2,
-      "first_seen": "2026-12-04T08:37:43+00:00",
-      "last_seen": "2026-12-04T08:37:43+00:00",
-      "stale": false,
-      "links": [
-        {
-          "source": "Yumblin",
-          "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-arboledas-norte-1630650"
-        }
-      ],
-      "sources": [
-        "Yumblin"
       ],
       "source_count": 1
     },
@@ -2733,7 +2140,7 @@
       "area_m2": 154,
       "parking": 2,
       "first_seen": "2026-11-26T05:05:05+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -2761,7 +2168,7 @@
       "area_m2": 147,
       "parking": 5,
       "first_seen": "2026-12-12T11:06:14+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -2771,34 +2178,6 @@
       ],
       "sources": [
         "Ciencuadras"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "6ad560cd12bd131c",
-      "source": "Yumblin",
-      "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-ciudad-jardin-comuna-22-cali-ciudad-cali-sur-valle-del-cauca-rap-pacifico-760032-colombia-1630626",
-      "title": "Apartamento en arriendo Ciudad Jardín, Comuna 22, Cali Ciudad, Cali, Sur, Valle Del Cauca, Rap Pacífico, 760032, Colombia",
-      "description": "COP $ 7.000.000 Apartamento en arriendo Ciudad Jardín, Comuna 22, Cali Ciudad, Cali, Sur, Valle Del Cauca, Rap Pacífico, 760032, Colombia Ciudad jardín, Cali, Valle del Cauca, Colombia Apartamentos Arriendo 3 habitaciones bed 3 baños shower 147 m² fullscreen Experimente el privilegio de habitar un espacio donde la libertad visual, la amplitud de una residencia independiente y el lujo contemporáneo convergen. Este imponente apartamento de 147 m^2 en el piso 10 del C.R. Ankara ofrece un entorno de absoluta serenidad,",
-      "property_type": "Apartamento",
-      "zone": "Ciudad Jardín",
-      "macro_zone": "Sur",
-      "price": 7000000,
-      "bedrooms": 3,
-      "bathrooms": 3,
-      "area_m2": 147,
-      "parking": null,
-      "first_seen": "2026-12-04T08:37:43+00:00",
-      "last_seen": "2026-12-04T08:37:43+00:00",
-      "stale": false,
-      "links": [
-        {
-          "source": "Yumblin",
-          "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-ciudad-jardin-comuna-22-cali-ciudad-cali-sur-valle-del-cauca-rap-pacifico-760032-colombia-1630626"
-        }
-      ],
-      "sources": [
-        "Yumblin"
       ],
       "source_count": 1
     },
@@ -2817,7 +2196,7 @@
       "area_m2": 290,
       "parking": 2,
       "first_seen": "2026-12-18T06:35:59+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -2845,7 +2224,7 @@
       "area_m2": 275,
       "parking": 3,
       "first_seen": "2026-11-05T20:40:11+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -2873,7 +2252,7 @@
       "area_m2": 168,
       "parking": null,
       "first_seen": "2026-11-26T05:05:05+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -2901,7 +2280,7 @@
       "area_m2": 240,
       "parking": 3,
       "first_seen": "2026-11-24T06:03:35+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -2929,7 +2308,7 @@
       "area_m2": 231,
       "parking": 3,
       "first_seen": "2026-11-23T21:26:04+00:00",
-      "last_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2026-12-18T13:53:21+00:00",
       "stale": false,
       "links": [
         {
@@ -2939,34 +2318,6 @@
       ],
       "sources": [
         "FincaRaíz"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "424627092d8868b8",
-      "source": "Yumblin",
-      "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-avenida-2-bis-norte-34n-35-san-vicente-cali-valle-del-cauca-colombia-1630543",
-      "title": "Apartamento en arriendo Avenida 2 Bis Norte #34n - 35, San Vicente, Cali, Valle Del Cauca, Colombia",
-      "description": "COP $ 200.000 Apartamento en arriendo Avenida 2 Bis Norte #34n - 35, San Vicente, Cali, Valle Del Cauca, Colombia Avenida 2 bis norte #34n - 35, Cali, Valle del Cauca, Colombia Apartamentos Arriendo 1 habitación bed 1 baño shower 30 m² fullscreen ¡Disfruta Cali y vive su feria con comodidad, privacidad y una ubicación estratégica! Alquiler de rentas cortas y largas de acogedor apartamento amoblado de 30 m², ubicado en un segundo piso en el norte de Cali, cerca del Centro Comercial Chipichape. Completamente equipado",
-      "property_type": "Apartamento",
-      "zone": "Chipichape",
-      "macro_zone": "Norte",
-      "price": null,
-      "bedrooms": null,
-      "bathrooms": 1,
-      "area_m2": 30,
-      "parking": null,
-      "first_seen": "2026-12-04T08:37:43+00:00",
-      "last_seen": "2026-12-04T08:37:43+00:00",
-      "stale": false,
-      "links": [
-        {
-          "source": "Yumblin",
-          "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-avenida-2-bis-norte-34n-35-san-vicente-cali-valle-del-cauca-colombia-1630543"
-        }
-      ],
-      "sources": [
-        "Yumblin"
       ],
       "source_count": 1
     },
@@ -3107,34 +2458,6 @@
       ],
       "sources": [
         "FincaRaíz"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "bcf1b325eec11026",
-      "source": "A&C Inmobiliarios",
-      "url": "https://aycinmobiliarios.com/inmueble/apartaestudio-en-arriendo-san-luis-cali_2243",
-      "title": "Apartaestudio En Arriendo - San Luis, Cali",
-      "description": "$650.000 Apartaestudio en San Luis en Arriendo 2243 Cali , San Luis ¡Encuentra el espacio ideal para vivir con comodidad y tranquilidad! Este práctico apartaestudio de dos ambientes, ubicado en el barrio San Luis, es una excelente opción para quienes buscan un lugar acogedor, funcional y con fácil acceso a los servicios del sector. El inmueble esta en un segundo piso, cuenta con una habitación independiente con clóset, baño, sala comedor, cocina sencilla y zona de oficios con lavadero y punto para lavadora. Además,",
-      "property_type": "Apartaestudio",
-      "zone": "Cali (zona por confirmar)",
-      "macro_zone": "Otra zona de Cali",
-      "price": 650000,
-      "bedrooms": null,
-      "bathrooms": null,
-      "area_m2": null,
-      "parking": null,
-      "first_seen": "2026-08-17T10:52:22+00:00",
-      "last_seen": "2026-12-04T08:37:43+00:00",
-      "stale": true,
-      "links": [
-        {
-          "source": "A&C Inmobiliarios",
-          "url": "https://aycinmobiliarios.com/inmueble/apartaestudio-en-arriendo-san-luis-cali_2243"
-        }
-      ],
-      "sources": [
-        "A&C Inmobiliarios"
       ],
       "source_count": 1
     },
@@ -6051,34 +5374,6 @@
       "source_count": 1
     },
     {
-      "id": "35ffa810b0a54ab8",
-      "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-tierralinda-cali/194701191",
-      "title": "Destacado Gold Gold $ 1.600.000 Apartamento en Cali, Valle del cauca 2 Habs. 2 Baños 63 m² Apartamento en arriendo en tierralinda, cali ¡Vive con el e",
-      "description": "Destacado Gold Gold $ 1.600.000 Apartamento en Cali, Valle del cauca 2 Habs. 2 Baños 63 m² Apartamento en arriendo en tierralinda, cali ¡Vive con el estilo y la comodidad que tú y tu familia merecen! Se arrienda espectacular apartamento en Ciudad Pacífica, ubicado en el exclusivo conjunto residencial Tierralinda del Parque. Con una construcción moderna y acabados de verdadero lujo, este inmueble en octavo piso ofrece una iluminación natural envidiable y una vista privilegiada. Su ubicación es inmejorable, situada m",
-      "property_type": "Apartamento",
-      "zone": "Ciudad Pacífica",
-      "macro_zone": "Sur",
-      "price": 1600000,
-      "bedrooms": null,
-      "bathrooms": 2,
-      "area_m2": 63,
-      "parking": null,
-      "first_seen": "2026-12-04T08:37:43+00:00",
-      "last_seen": "2026-12-04T08:37:43+00:00",
-      "stale": true,
-      "links": [
-        {
-          "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-tierralinda-cali/194701191"
-        }
-      ],
-      "sources": [
-        "FincaRaíz"
-      ],
-      "source_count": 1
-    },
-    {
       "id": "16bc68da1529d49a",
       "source": "Ciencuadras",
       "url": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-lili-cali-3954292",
@@ -7611,34 +6906,6 @@
         {
           "source": "FincaRaíz",
           "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-pance-cali/194732731"
-        }
-      ],
-      "sources": [
-        "FincaRaíz"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "8c9606091347a548",
-      "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cristales-cali/194666996",
-      "title": "Destacado Gold Gold $ 5.400.000 Apartamento en Cali, Valle del cauca 3 Habs. 4 Baños 122 m² Apartamento en arriendo en cristales, cali Precioso Aparta",
-      "description": "Destacado Gold Gold $ 5.400.000 Apartamento en Cali, Valle del cauca 3 Habs. 4 Baños 122 m² Apartamento en arriendo en cristales, cali Precioso Apartamento en Alquiler Cristales - Hermosa vista para contemplar, cuenta con iluminación y frescura natural, acabados de lujo y una distribución armoniosa - Cuenta con ambiente tipo loft en sala comedor, cocina abierta con isla, estudio y balcón para el disfrute en familia, además 2 alcobas auxiliares con closet y hermosa vista, baño de alcobas, y alcoba principal con vest",
-      "property_type": "Apartamento",
-      "zone": "Cristales",
-      "macro_zone": "Oeste",
-      "price": 5400000,
-      "bedrooms": 2,
-      "bathrooms": 4,
-      "area_m2": 122,
-      "parking": 2,
-      "first_seen": "2026-12-04T08:37:43+00:00",
-      "last_seen": "2026-12-04T08:37:43+00:00",
-      "stale": true,
-      "links": [
-        {
-          "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cristales-cali/194666996"
         }
       ],
       "sources": [
