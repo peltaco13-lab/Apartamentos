@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 4,
-    "updated_at": "2027-01-01T00:36:02+00:00",
+    "updated_at": "2027-01-01T08:20:24+00:00",
     "price_policy": "no_fixed_cap",
     "total": 253,
     "source_count": 12,
@@ -15,7 +15,7 @@
         "ok": true,
         "found": 21,
         "errors": [],
-        "last_checked": "2027-01-01T00:36:02+00:00",
+        "last_checked": "2027-01-01T08:20:24+00:00",
         "skipped": false,
         "manual_urls": [
           "https://www.fincaraiz.com.co/arriendo/apartamentos/cali/valle-del-cauca"
@@ -29,7 +29,7 @@
         "ok": true,
         "found": 28,
         "errors": [],
-        "last_checked": "2027-01-01T00:36:02+00:00",
+        "last_checked": "2027-01-01T08:20:24+00:00",
         "skipped": false,
         "manual_urls": [
           "https://www.ciencuadras.com/arriendo/cali/cali/apartamento"
@@ -43,7 +43,7 @@
         "ok": true,
         "found": 0,
         "errors": [],
-        "last_checked": "2027-01-01T00:36:02+00:00",
+        "last_checked": "2027-01-01T08:20:24+00:00",
         "skipped": false,
         "manual_urls": [
           "https://listado.mercadolibre.com.co/apartamentos-en-arriendo-cali"
@@ -72,7 +72,7 @@
         "found": 0,
         "errors": [],
         "last_checked": "2027-01-01T00:36:02+00:00",
-        "skipped": false,
+        "skipped": true,
         "manual_urls": [
           "https://arriendo.com/co/apartamentos/cali/"
         ]
@@ -88,7 +88,7 @@
           "https://www.unisa.com.co/inmuebles/g/arriendo/t/apartamentos/c/cali/: HTTPError"
         ],
         "last_checked": "2027-01-01T00:36:02+00:00",
-        "skipped": false,
+        "skipped": true,
         "manual_urls": [
           "https://www.unisa.com.co/inmuebles/g/arriendo/t/apartamentos/c/cali/"
         ]
@@ -102,7 +102,7 @@
         "found": 0,
         "errors": [],
         "last_checked": "2027-01-01T00:36:02+00:00",
-        "skipped": false,
+        "skipped": true,
         "manual_urls": [
           "https://bienco.com.co/inmuebles/arriendo"
         ]
@@ -116,7 +116,7 @@
         "found": 18,
         "errors": [],
         "last_checked": "2027-01-01T00:36:02+00:00",
-        "skipped": false,
+        "skipped": true,
         "manual_urls": [
           "https://www.aycinmobiliarios.com/busqueda/pagina/1/gestion/arriendo"
         ]
@@ -130,7 +130,7 @@
         "found": 0,
         "errors": [],
         "last_checked": "2027-01-01T00:36:02+00:00",
-        "skipped": false,
+        "skipped": true,
         "manual_urls": [
           "https://www.metroredinmobiliariacali.com.co/"
         ]
@@ -158,7 +158,7 @@
         "found": 0,
         "errors": [],
         "last_checked": "2027-01-01T00:36:02+00:00",
-        "skipped": false,
+        "skipped": true,
         "manual_urls": [
           "https://www.nuroa.com.co/arriendo/apartamento-cali"
         ]
@@ -174,7 +174,7 @@
           "https://www.yumblin.com/co/clasificados/galeria/colombia/valle-del-cauca/cali/arriendo/apartamentos: HTTPError"
         ],
         "last_checked": "2027-01-01T00:36:02+00:00",
-        "skipped": false,
+        "skipped": true,
         "manual_urls": [
           "https://www.yumblin.com/co/clasificados/galeria/colombia/valle-del-cauca/cali/arriendo/apartamentos"
         ]
@@ -709,8 +709,8 @@
     },
     {
       "id": "0df92bcf4ac8b0b3",
-      "source": "Yumblin",
-      "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-san-juan-bosco-comuna-3-1796396",
+      "source": "A&C Inmobiliarios",
+      "url": "https://aycinmobiliarios.com/inmueble/apartamento-en-arriendo-santa-elena-cali_3275",
       "title": "Apartamento En Arriendo - Santa Elena, Cali",
       "description": "$750.000 Apartamento en Santa Elena en Arriendo 3275 Cali , Santa Elena ¡Encuentra en el barrio Santa Elena un espacio cómodo y funcional para disfrutar de tu próximo hogar! Este apartamento en alquiler, ubicado en un cuarto piso, cuenta con una distribución pensada para brindarte comodidad en cada ambiente y se encuentra en un sector con fácil acceso a restaurantes, parques, supermercados de cadena e instituciones educativas. Al ingresar encontrarás una sala comedor, baño social y cocina sencilla. Dispone de tres ",
       "property_type": "Apartamento",
@@ -760,7 +760,7 @@
       "area_m2": 65,
       "parking": 1,
       "first_seen": "2026-12-02T10:54:20+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
@@ -788,7 +788,7 @@
       "area_m2": 65,
       "parking": 1,
       "first_seen": "2026-12-23T02:20:55+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
@@ -863,9 +863,37 @@
       "source_count": 2
     },
     {
+      "id": "082eaa24093ee8d7",
+      "source": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-el-poblado-i-cali/194751017",
+      "title": "Black Black BIENCO SAS $ 860.000 Apartamento en Cali, Valle del cauca Publicado hace 16 días 1 Hab 1 Baño 50 m² Apartamento en arriendo en el poblado",
+      "description": "Black Black BIENCO SAS $ 860.000 Apartamento en Cali, Valle del cauca Publicado hace 16 días 1 Hab 1 Baño 50 m² Apartamento en arriendo en el poblado i, cali Cod Web 129180 Se arrienda hermoso apartamento de un solo ambiente, ideal para quienes buscan comodidad y tranquilidad. Cuenta con un baño totalmente enchapado, cocina tradicional con divisiones y espacios de almacenamiento en la parte inferior, habitación amplia y un espacio cómodo para sala-comedor. Además, dispone de una terraza bastante amplia, desde donde",
+      "property_type": "Apartamento",
+      "zone": "El Poblado",
+      "macro_zone": "Este",
+      "price": 860000,
+      "bedrooms": 1,
+      "bathrooms": 1,
+      "area_m2": 50,
+      "parking": null,
+      "first_seen": "2026-12-20T00:58:09+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
+      "stale": false,
+      "links": [
+        {
+          "source": "FincaRaíz",
+          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-el-poblado-i-cali/194751017"
+        }
+      ],
+      "sources": [
+        "FincaRaíz"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "5f4fd3bc2ec767ff",
-      "source": "Yumblin",
-      "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-ciudad-cordoba-oriente-547721",
+      "source": "A&C Inmobiliarios",
+      "url": "https://aycinmobiliarios.com/inmueble/apartamento-en-arriendo-ciudad-del-valle-candelaria_4999",
       "title": "Apartamento En Arriendo - Ciudad Del Valle, Candelaria",
       "description": "$900.000 Apartamento en Ciudad del Valle en Arriendo 4999 Candelaria , Ciudad del Valle Descubre este acogedor apartamento en alquiler, en Ciudad del Valle, ideal para quienes buscan un espacio funcional, agradable y ubicado en un conjunto residencial que ofrece comodidad y diferentes alternativas para disfrutar en familia. Situado en un tercer piso, con acceso por escaleras, este inmueble te recibe con una cómoda sala-comedor que se integra con un balcón, un espacio perfecto para disfrutar de la ventilación natura",
       "property_type": "Apartamento",
@@ -918,7 +946,7 @@
       "area_m2": 60,
       "parking": 2,
       "first_seen": "2026-11-28T02:41:01+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
@@ -946,7 +974,7 @@
       "area_m2": 65,
       "parking": 1,
       "first_seen": "2026-12-25T17:46:08+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
@@ -988,34 +1016,6 @@
       "source_count": 1
     },
     {
-      "id": "5b265f927585d6a1",
-      "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-benjamin-herrera-cali/193936150",
-      "title": "Black Black CASANET SAS $ 1.000.000 Apartamento en Cali, Valle del cauca Publicado hace 6 meses 2 Habs. 1 Baño 50 m² Apartamento en arriendo en benjam",
-      "description": "Black Black CASANET SAS $ 1.000.000 Apartamento en Cali, Valle del cauca Publicado hace 6 meses 2 Habs. 1 Baño 50 m² Apartamento en arriendo en benjamin herrera, cali Descubre la oportunidad de estrenar un cómodo apartamento ubicado en una zona comercial de gran dinamismo. Este atractivo inmueble, con apenas tres años de antigüedad, cuenta con dos amplias habitaciones que brindan un ambiente ideal para el descanso y la privacidad. La luminosa sala comedor se integra perfectamente con una cocina semi integral a gas,",
-      "property_type": "Apartamento",
-      "zone": "Cali (zona por confirmar)",
-      "macro_zone": "Otra zona de Cali",
-      "price": 1000000,
-      "bedrooms": null,
-      "bathrooms": 1,
-      "area_m2": 50,
-      "parking": null,
-      "first_seen": "2026-12-25T03:07:32+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
-      "stale": false,
-      "links": [
-        {
-          "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-benjamin-herrera-cali/193936150"
-        }
-      ],
-      "sources": [
-        "FincaRaíz"
-      ],
-      "source_count": 1
-    },
-    {
       "id": "952aefff3594bdc4",
       "source": "Ciencuadras",
       "url": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-urbanizacion-la-base-planta-y-talleres-cali-3950397",
@@ -1030,7 +1030,7 @@
       "area_m2": 55,
       "parking": 1,
       "first_seen": "2026-11-25T12:56:22+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
@@ -1040,34 +1040,6 @@
       ],
       "sources": [
         "Ciencuadras"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "569ced65b3ff8871",
-      "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-pance-cali/194743496",
-      "title": "Black Black BIENCO SAS $ 1.000.000 Apartamento en Cali, Valle del cauca Publicado hace 17 días 2 Habs. 2 Baños 58 m² Apartamento en arriendo en pance,",
-      "description": "Black Black BIENCO SAS $ 1.000.000 Apartamento en Cali, Valle del cauca Publicado hace 17 días 2 Habs. 2 Baños 58 m² Apartamento en arriendo en pance, cali WEB:129263 Se alquila apartamento en el conjunto residencial Tierra Linda de La Planicie, ubicado en un octavo piso con ascensor. El inmueble se encuentra en obra gris, Cuenta con dos habitaciones, espacio para cocina, dos baños, sala-comedor y balcón con excelente potencial para disfrutar de una agradable vista. La unidad residencial ofrece parqueadero comunita",
-      "property_type": "Apartamento",
-      "zone": "Pance",
-      "macro_zone": "Sur",
-      "price": 1000000,
-      "bedrooms": null,
-      "bathrooms": 2,
-      "area_m2": 58,
-      "parking": null,
-      "first_seen": "2026-12-23T22:56:43+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
-      "stale": false,
-      "links": [
-        {
-          "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-pance-cali/194743496"
-        }
-      ],
-      "sources": [
-        "FincaRaíz"
       ],
       "source_count": 1
     },
@@ -1086,40 +1058,12 @@
       "area_m2": 50,
       "parking": null,
       "first_seen": "2026-11-30T22:36:12+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
           "source": "FincaRaíz",
           "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cali/194650496"
-        }
-      ],
-      "sources": [
-        "FincaRaíz"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "4a5717a069ccc7ad",
-      "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-olimpico-cali/194731925",
-      "title": "Black Black Suma Inmobiliaria SAS $ 1.150.000 Apartamento en Cali, Valle del cauca Publicado hace 21 días 2 Habs. 1 Baño 45 m² Apartamento en arriendo",
-      "description": "Black Black Suma Inmobiliaria SAS $ 1.150.000 Apartamento en Cali, Valle del cauca Publicado hace 21 días 2 Habs. 1 Baño 45 m² Apartamento en arriendo en olimpico, cali Se alquila apartamento tercer piso (302) ubicado en el edificio Tania Vanessa, barrio olímpico. Cuenta con dos alcobas, cada una con su respectivo closet, baño social, sala comedor-amplia, cocina semi integral, zona de ropa ventilada e iluminada y parqueadero para moto. Inmueble localizado a dos cuadras de la autopista, fáciles vías de acceso y supe",
-      "property_type": "Apartamento",
-      "zone": "Cali (zona por confirmar)",
-      "macro_zone": "Otra zona de Cali",
-      "price": 1150000,
-      "bedrooms": null,
-      "bathrooms": 1,
-      "area_m2": 45,
-      "parking": null,
-      "first_seen": "2026-12-11T20:53:46+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
-      "stale": false,
-      "links": [
-        {
-          "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-olimpico-cali/194731925"
         }
       ],
       "sources": [
@@ -1142,7 +1086,7 @@
       "area_m2": 51,
       "parking": 1,
       "first_seen": "2026-11-26T15:17:22+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
@@ -1184,26 +1128,26 @@
       "source_count": 1
     },
     {
-      "id": "4056a86547597b4a",
+      "id": "aadbedc2fa7542b5",
       "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-evaristo-garcia-cali/194718863",
-      "title": "Black Black BIENCO SAS $ 1.300.000 Apartamento en Cali, Valle del cauca Publicado hace 24 días 2 Habs. 1 Baño 48 m² Apartamento en arriendo en evarist",
-      "description": "Black Black BIENCO SAS $ 1.300.000 Apartamento en Cali, Valle del cauca Publicado hace 24 días 2 Habs. 1 Baño 48 m² Apartamento en arriendo en evaristo garcia, cali Código web 128714. Bienco Alquila apartamento en el Conjunto Residencial Oporto, ubicado en piso once, ideal para quienes buscan comodidad y una excelente ubicación. Cuenta con cocina semiintegral, zona de oficios, sala comedor con balcón y agradable vista, espacio para estudio, un baño y dos alcobas sin clóset. La unidad dispone de parqueadero comunita",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-canaveralejo-cali/194730763",
+      "title": "Black Black EMPORIO BIENES Y CAPITALES S.A.S $ 1.300.000 Apartamento en Cali, Valle del cauca Publicado hace 22 días 2 Habs. 1 Baño 60 m² Apartamento",
+      "description": "Black Black EMPORIO BIENES Y CAPITALES S.A.S $ 1.300.000 Apartamento en Cali, Valle del cauca Publicado hace 22 días 2 Habs. 1 Baño 60 m² Apartamento en arriendo en cañaveralejo, cali ¡El espacio que necesitas y la ubicación que estabas buscando! Descubre este encantador apartamento de 60 m² en el tradicional barrio El Lido, una excelente opción para quienes valoran la comodidad, la amplitud y la buena ubicación. Situado en un tercer piso, te ofrece una agradable sala-comedor, cocina amplia, zona de oficios, baño c",
       "property_type": "Apartamento",
-      "zone": "Norte (barrio por confirmar)",
-      "macro_zone": "Norte",
+      "zone": "Cali (zona por confirmar)",
+      "macro_zone": "Otra zona de Cali",
       "price": 1300000,
       "bedrooms": null,
       "bathrooms": 1,
-      "area_m2": 48,
+      "area_m2": 60,
       "parking": null,
-      "first_seen": "2026-12-16T01:12:19+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "first_seen": "2026-12-24T17:44:46+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
           "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-evaristo-garcia-cali/194718863"
+          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-canaveralejo-cali/194730763"
         }
       ],
       "sources": [
@@ -1226,7 +1170,7 @@
       "area_m2": 56,
       "parking": 2,
       "first_seen": "2026-11-13T16:24:46+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
@@ -1238,6 +1182,43 @@
         "Ciencuadras"
       ],
       "source_count": 1
+    },
+    {
+      "id": "e392f2c2d429b3b5",
+      "source": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-las-vegas-de-comfandi-cali/194726328",
+      "title": "Black Black AB Servicios Inmobiliarios $ 1.400.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 23 días 3 Habs. 2 Baños",
+      "description": "Black Black AB Servicios Inmobiliarios $ 1.400.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 23 días 3 Habs. 2 Baños 60 m² Apartamento en arriendo en las vegas de comfandi, cali ¡APARTAMENTO EN ARRIENDO – MULTIFAMILIAR CIPRÉS! Ubicado en el sector de Vegas de Comfandi. Cómodo apartamento en tercer piso, distribuido de la siguiente manera: ✨ 3 habitaciones, dos de ellas con clóset. ✨ Habitación principal con baño privado. ✨ Sala comedor. ✨ Cocina. ✨ Baño social. ✨ Zona de oficios. ¡",
+      "property_type": "Apartamento",
+      "zone": "Cali (zona por confirmar)",
+      "macro_zone": "Otra zona de Cali",
+      "price": 1400000,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "area_m2": 60,
+      "parking": null,
+      "first_seen": "2026-12-11T03:28:14+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
+      "stale": false,
+      "links": [
+        {
+          "source": "FincaRaíz",
+          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-las-vegas-de-comfandi-cali/194726328"
+        },
+        {
+          "source": "Ciencuadras",
+          "url": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-otros-cali-3969289"
+        },
+        {
+          "source": "Ciencuadras",
+          "url": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-otros-cali-3985954"
+        }
+      ],
+      "sources": [
+        "Ciencuadras",
+        "FincaRaíz"
+      ],
+      "source_count": 2
     },
     {
       "id": "9e2d4df0525234a4",
@@ -1254,7 +1235,7 @@
       "area_m2": 28,
       "parking": 1,
       "first_seen": "2026-12-21T18:57:47+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
@@ -1282,7 +1263,7 @@
       "area_m2": 65,
       "parking": 2,
       "first_seen": "2026-08-23T07:52:05+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
@@ -1380,6 +1361,34 @@
       "source_count": 1
     },
     {
+      "id": "0ed56066f09cbba1",
+      "source": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-los-guayacanes-cali/194724639",
+      "title": "Black Black BIENCO SAS $ 1.500.000 Apartamento en Cali, Valle del cauca Publicado hace 23 días 2 Habs. 2 Baños 55 m² Apartamento en arriendo en los gu",
+      "description": "Black Black BIENCO SAS $ 1.500.000 Apartamento en Cali, Valle del cauca Publicado hace 23 días 2 Habs. 2 Baños 55 m² Apartamento en arriendo en los guayacanes, cali Web 128997 Bienco alquila undecimo piso con ascensor en la Gran Vía 2, el apartamento consta de sala comedor, una pequeña zona que puede servir como estudio, balcón con malla de seguridad y vista hacía el interior del conjunto, cocina semi integral, estufa empotrada, gabinetes inferiores y superiores en buen estado, zona de oficio, tendero tipo duplex, ",
+      "property_type": "Apartamento",
+      "zone": "Cali (zona por confirmar)",
+      "macro_zone": "Otra zona de Cali",
+      "price": 1500000,
+      "bedrooms": null,
+      "bathrooms": 2,
+      "area_m2": 55,
+      "parking": null,
+      "first_seen": "2026-08-16T20:39:35+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
+      "stale": false,
+      "links": [
+        {
+          "source": "FincaRaíz",
+          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-los-guayacanes-cali/194724639"
+        }
+      ],
+      "sources": [
+        "FincaRaíz"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "10f2e5a0becc7979",
       "source": "Ciencuadras",
       "url": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-cali-cali-3695917",
@@ -1394,7 +1403,7 @@
       "area_m2": 56,
       "parking": 2,
       "first_seen": "2026-08-16T20:39:35+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
@@ -1427,7 +1436,7 @@
       "area_m2": 65,
       "parking": 2,
       "first_seen": "2026-08-16T20:39:35+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
@@ -1464,7 +1473,7 @@
       "area_m2": 67,
       "parking": 2,
       "first_seen": "2026-11-21T02:15:21+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
@@ -1492,7 +1501,7 @@
       "area_m2": 60,
       "parking": 2,
       "first_seen": "2026-11-27T09:40:59+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
@@ -1502,34 +1511,6 @@
       ],
       "sources": [
         "Ciencuadras"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "cdfd493762ef8312",
-      "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-las-vegas-de-comfandi-cali/194702745",
-      "title": "Oportunidad Black Black PALACIOS AGENCIA INMOBILIARIA SAS $ 1.500.000 Apartamento en Cali, Valle del cauca Publicado hace 28 días 2 Habs. 2 Baños 60 m",
-      "description": "Oportunidad Black Black PALACIOS AGENCIA INMOBILIARIA SAS $ 1.500.000 Apartamento en Cali, Valle del cauca Publicado hace 28 días 2 Habs. 2 Baños 60 m² Apartamento en arriendo en las vegas de comfandi, cali APARTAMENTO EN ARRIENDO – SUR DE CALI, VEGAS DE CONFANDI Se arrienda amplio y cómodo apartamento ubicado en el barrio Vegas de Confandi, al sur de Cali, en una excelente zona residencial, con fácil acceso a vías principales, transporte público y establecimientos comerciales. Ubicación: Carrera 85E #54-79, Aparta",
-      "property_type": "Apartamento",
-      "zone": "Sur (barrio por confirmar)",
-      "macro_zone": "Sur",
-      "price": 1500000,
-      "bedrooms": null,
-      "bathrooms": 2,
-      "area_m2": 60,
-      "parking": null,
-      "first_seen": "2026-12-05T17:59:39+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
-      "stale": false,
-      "links": [
-        {
-          "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-las-vegas-de-comfandi-cali/194702745"
-        }
-      ],
-      "sources": [
-        "FincaRaíz"
       ],
       "source_count": 1
     },
@@ -1604,7 +1585,7 @@
       "area_m2": 60,
       "parking": 1,
       "first_seen": "2026-11-15T09:26:51+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
@@ -1614,34 +1595,6 @@
       ],
       "sources": [
         "Ciencuadras"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "06bb4665fc4e5e4a",
-      "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cachipay-cali/194726237",
-      "title": "Black Black MICASA INMOBILIARIOS SAS $ 1.600.000 Apartamento en Cali, Valle del cauca Publicado hace 22 días 2 Habs. 2 Baños 50 m² Apartamento en arri",
-      "description": "Black Black MICASA INMOBILIARIOS SAS $ 1.600.000 Apartamento en Cali, Valle del cauca Publicado hace 22 días 2 Habs. 2 Baños 50 m² Apartamento en arriendo en cachipay, cali ✨ ¡Apartamento para estrenar en Cachipay!Disfruta de este apartamento en el piso 11, con excelente iluminación natural, acabados de calidad y balcón con vista panorámica.✅ 2 habitaciones con clósets.✅ 2 baños: privado y social.✅ Amplia sala-comedor.✅ Cocina integral de full acabados, equipada con extractor.✅ Balcón con vista exterior.✅ Piso 11.✅",
-      "property_type": "Apartamento",
-      "zone": "Cachipay / Kachipay",
-      "macro_zone": "Sur",
-      "price": 1600000,
-      "bedrooms": 2,
-      "bathrooms": 2,
-      "area_m2": 50,
-      "parking": null,
-      "first_seen": "2026-12-11T03:28:14+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
-      "stale": false,
-      "links": [
-        {
-          "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cachipay-cali/194726237"
-        }
-      ],
-      "sources": [
-        "FincaRaíz"
       ],
       "source_count": 1
     },
@@ -1660,7 +1613,7 @@
       "area_m2": 62,
       "parking": 2,
       "first_seen": "2026-12-16T01:12:19+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
@@ -1768,26 +1721,26 @@
       "source_count": 2
     },
     {
-      "id": "32b3241c26bddde0",
+      "id": "5e2e78935b225f85",
       "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-villa-colombia-cali/194745160",
-      "title": "Black Black BIENCO SAS $ 1.700.000 Apartamento en Cali, Valle del cauca Publicado hace 16 días 2 Habs. 2 Baños 66 m² Apartamento en arriendo en villa",
-      "description": "Black Black BIENCO SAS $ 1.700.000 Apartamento en Cali, Valle del cauca Publicado hace 16 días 2 Habs. 2 Baños 66 m² Apartamento en arriendo en villa colombia, cali WEB 129103 ¡Hermoso apartamento en alquiler en el Conjunto Residencial Tierra Linda del Lago! Ubicado en un piso 9 con ascensor, este apartamento ofrece espacios funcionales, acabados modernos y una excelente distribución, ideales para disfrutar de comodidad y tranquilidad. Cuenta con una acogedora sala-comedor integrada con zona de estudio, cocina con ",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cachipay-cali/194750435",
+      "title": "Black Black BIENCO SAS $ 1.700.000 Apartamento en Cali, Valle del cauca Publicado hace 16 días 2 Habs. 2 Baños 60 m² Apartamento en arriendo en cachip",
+      "description": "Black Black BIENCO SAS $ 1.700.000 Apartamento en Cali, Valle del cauca Publicado hace 16 días 2 Habs. 2 Baños 60 m² Apartamento en arriendo en cachipay, cali CODIGO. 129240 SE ALQUILA apartamento, al sur de la ciudad, fácil acceso, piso 12 con ascensor, escaleras de emergencia, ubicado en CONJUNTO RESIDENCIAL MANZANO, barrio Kachipay. Al interior de este hermoso apartamento encontraras 2 habitaciones, una con closet, principal con baño y Vestier, sala comedor, balcón con ventanal en vidrio corredizo que brinda vis",
       "property_type": "Apartamento",
-      "zone": "Cali (zona por confirmar)",
-      "macro_zone": "Otra zona de Cali",
+      "zone": "Bochalema",
+      "macro_zone": "Sur",
       "price": 1700000,
-      "bedrooms": null,
+      "bedrooms": 2,
       "bathrooms": 2,
-      "area_m2": 66,
+      "area_m2": 60,
       "parking": null,
-      "first_seen": "2026-12-16T01:12:19+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "first_seen": "2026-12-30T15:11:10+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
           "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-villa-colombia-cali/194745160"
+          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cachipay-cali/194750435"
         }
       ],
       "sources": [
@@ -1810,7 +1763,7 @@
       "area_m2": 63,
       "parking": 2,
       "first_seen": "2026-12-04T17:58:44+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
@@ -1894,7 +1847,7 @@
       "area_m2": 90,
       "parking": 1,
       "first_seen": "2026-12-21T18:57:47+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
@@ -1950,7 +1903,7 @@
       "area_m2": 64,
       "parking": 2,
       "first_seen": "2026-12-15T05:08:36+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
@@ -1960,6 +1913,34 @@
       ],
       "sources": [
         "Ciencuadras"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "f3805785655c64fa",
+      "source": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bochalema-cali/192850936",
+      "title": "Black Black Plusag SAS Inmobiliaria $ 1.800.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 1 año 2 Habs. 2 Baños 60 m",
+      "description": "Black Black Plusag SAS Inmobiliaria $ 1.800.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 1 año 2 Habs. 2 Baños 60 m² Apartamento en arriendo en bochalema, cali Descubre este espectacular apartamento en arriendo, ubicado en el exclusivo sector de Guayacan, Cali, Valle del Cauca. Una propiedad de 60 m² construidos, ideal para quienes buscan actualizar su estilo de vida en un espacio moderno y funcional, con la ventaja de ser una construcción de menos de un año de antigüedad que gara",
+      "property_type": "Apartamento",
+      "zone": "Bochalema",
+      "macro_zone": "Sur",
+      "price": 1800000,
+      "bedrooms": null,
+      "bathrooms": 2,
+      "area_m2": 60,
+      "parking": null,
+      "first_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
+      "stale": false,
+      "links": [
+        {
+          "source": "FincaRaíz",
+          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bochalema-cali/192850936"
+        }
+      ],
+      "sources": [
+        "FincaRaíz"
       ],
       "source_count": 1
     },
@@ -1978,7 +1959,7 @@
       "area_m2": 55,
       "parking": 2,
       "first_seen": "2026-11-27T09:40:59+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
@@ -1988,6 +1969,34 @@
       ],
       "sources": [
         "Ciencuadras"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "eb4b1ccbb277dcde",
+      "source": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-las-vegas-de-comfandi-cali/194776578",
+      "title": "Black Black MICASA INMOBILIARIOS SAS $ 1.800.000 Apartamento en Cali, Valle del cauca Publicado hace 10 días 3 Habs. 2 Baños 62 m² Apartamento en arri",
+      "description": "Black Black MICASA INMOBILIARIOS SAS $ 1.800.000 Apartamento en Cali, Valle del cauca Publicado hace 10 días 3 Habs. 2 Baños 62 m² Apartamento en arriendo en las vegas de comfandi, cali ✨ ¡Tu nuevo hogar te está esperando! ✨ Conoce este apartamento de 56 m², ubicado en el Conjunto Residencial Belaterra Tempus, en el sector de Las Vegas del Lili, al sur de Cali. Un espacio con excelente distribución, acabados de calidad y una agradable vista panorámica. Características del inmueble: ✅ Área: 56 m². ✅ 3 habitaciones c",
+      "property_type": "Apartamento",
+      "zone": "Valle del Lili",
+      "macro_zone": "Sur",
+      "price": 1800000,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "area_m2": 62,
+      "parking": null,
+      "first_seen": "2026-12-30T21:24:25+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
+      "stale": false,
+      "links": [
+        {
+          "source": "FincaRaíz",
+          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-las-vegas-de-comfandi-cali/194776578"
+        }
+      ],
+      "sources": [
+        "FincaRaíz"
       ],
       "source_count": 1
     },
@@ -2020,26 +2029,26 @@
       "source_count": 1
     },
     {
-      "id": "0f4174209c290469",
+      "id": "64f4f56a86259186",
       "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-la-selva-cali/194495978",
-      "title": "Black Black MICASA INMOBILIARIOS SAS $ 2.000.000 Apartamento en Cali, Valle del cauca Publicado hace 1 mes 2 Habs. 2 Baños 58 m² Apartamento en arrien",
-      "description": "Black Black MICASA INMOBILIARIOS SAS $ 2.000.000 Apartamento en Cali, Valle del cauca Publicado hace 1 mes 2 Habs. 2 Baños 58 m² Apartamento en arriendo en la selva, cali ✨? ¡Tu nuevo hogar te está esperando! ?✨ Apartamento para estrenar con todo lo que necesitas para vivir cómodo y tranquilo: 58m² bien distribuidos para que aproveches cada espacio. 2 habitaciones ideales para tu familia, tu espacio de trabajo o visitas. 2 baños modernos y funcionales. Amplia zona de sala-comedor Práctica zona de lavandería para ma",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-valle-del-lili-cali/194741638",
+      "title": "Black Black ABC Inmobiliaria $ 1.900.000 Apartamento en Cali, Valle del cauca Publicado hace 18 días 2 Habs. 2 Baños 77 m² Apartamento en arriendo en",
+      "description": "Black Black ABC Inmobiliaria $ 1.900.000 Apartamento en Cali, Valle del cauca Publicado hace 18 días 2 Habs. 2 Baños 77 m² Apartamento en arriendo en valle del lili, cali En el corazón de Valle del Lili, una de las zonas más destacadas de la Zona Sur de Cali, se encuentra este moderno apartamento de 77 m², que ofrece un entorno ideal para quienes buscan un espacio funcional y acogedor. Este inmueble, situado en un estrato 4, se beneficia de su ubicación estratégica, que garantiza fácil acceso a importantes vías de ",
       "property_type": "Apartamento",
-      "zone": "Cali (zona por confirmar)",
-      "macro_zone": "Otra zona de Cali",
-      "price": 2000000,
-      "bedrooms": 2,
+      "zone": "Valle del Lili",
+      "macro_zone": "Sur",
+      "price": 1900000,
+      "bedrooms": null,
       "bathrooms": 2,
-      "area_m2": 58,
+      "area_m2": 77,
       "parking": null,
-      "first_seen": "2026-12-23T17:17:24+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "first_seen": "2026-12-24T03:14:57+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
           "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-la-selva-cali/194495978"
+          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-valle-del-lili-cali/194741638"
         }
       ],
       "sources": [
@@ -2090,7 +2099,7 @@
       "area_m2": 65,
       "parking": 2,
       "first_seen": "2026-12-16T01:12:19+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
@@ -2188,6 +2197,34 @@
       "source_count": 1
     },
     {
+      "id": "74795035481419f7",
+      "source": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-valle-del-lili-cali/194515934",
+      "title": "Black Black BIENCO SAS $ 2.350.000 Apartamento en Cali, Valle del cauca Publicado hace 1 mes 2 Habs. 2 Baños 55 m² Apartamento en arriendo en valle de",
+      "description": "Black Black BIENCO SAS $ 2.350.000 Apartamento en Cali, Valle del cauca Publicado hace 1 mes 2 Habs. 2 Baños 55 m² Apartamento en arriendo en valle del lili, cali web : 128285 SE ARRIENDA HERMOSO APARTAMENTO AMOBLADO, EN CONJUNTO RESIDENCIAL FORTEMADEIRO, ubicado en el séptimo piso con ascensor, valle del Lili, ideal para quienes buscan comodidad, tranquilidad y una excelente ubicación. Cuenta con dos habitaciones, una con clóset, siendo la principal con baño privado , Dispone de una amplia sala-comedor con excelen",
+      "property_type": "Apartamento",
+      "zone": "Valle del Lili",
+      "macro_zone": "Sur",
+      "price": 2350000,
+      "bedrooms": null,
+      "bathrooms": 2,
+      "area_m2": 55,
+      "parking": null,
+      "first_seen": "2026-12-16T01:12:19+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
+      "stale": false,
+      "links": [
+        {
+          "source": "FincaRaíz",
+          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-valle-del-lili-cali/194515934"
+        }
+      ],
+      "sources": [
+        "FincaRaíz"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "4d330789de5c5953",
       "source": "Yumblin",
       "url": "https://www.yumblin.com/co/clasificados/detalle/apartamento-en-arriendo-industrial-oriente-746644",
@@ -2216,6 +2253,34 @@
       "source_count": 1
     },
     {
+      "id": "8471a75e5c4bf7af",
+      "source": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-el-ingenio-cali/194742161",
+      "title": "Black Black BIENCO SAS $ 2.600.000 Apartamento en Cali, Valle del cauca Publicado hace 18 días 3 Habs. 3 Baños 94 m² Apartamento en arriendo en el ing",
+      "description": "Black Black BIENCO SAS $ 2.600.000 Apartamento en Cali, Valle del cauca Publicado hace 18 días 3 Habs. 3 Baños 94 m² Apartamento en arriendo en el ingenio, cali WEB 129006 Bienco arrienda hermoso apartamento ubicado en el sur de la ciudad, en un sector estratégico barrio el ingenio que combina comodidad, seguridad y fácil acceso a todo lo que usted y su familia necesitan. El conjunto residencial cuenta con vigilancia privada las 24 horas, piscina, amplias zonas verdes y parqueadero propio doble, brindando espacios ",
+      "property_type": "Apartamento",
+      "zone": "El Ingenio",
+      "macro_zone": "Sur",
+      "price": 2600000,
+      "bedrooms": null,
+      "bathrooms": 3,
+      "area_m2": 94,
+      "parking": null,
+      "first_seen": "2026-12-16T21:44:36+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
+      "stale": false,
+      "links": [
+        {
+          "source": "FincaRaíz",
+          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-el-ingenio-cali/194742161"
+        }
+      ],
+      "sources": [
+        "FincaRaíz"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "95ee0a9d0d0b66e7",
       "source": "Ciencuadras",
       "url": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-otros-cali-3990305",
@@ -2230,7 +2295,7 @@
       "area_m2": 90,
       "parking": 3,
       "first_seen": "2026-12-29T01:54:36+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
@@ -2258,7 +2323,7 @@
       "area_m2": 68,
       "parking": 2,
       "first_seen": "2026-12-30T21:24:25+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
@@ -2268,34 +2333,6 @@
       ],
       "sources": [
         "Ciencuadras"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "dd0d52ef744f47f1",
-      "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-chipichape-cali/193893489",
-      "title": "Black Black INCASA INMOBILIARIA NC- GROUP SAS $ 2.750.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 6 meses 2 Habs.",
-      "description": "Black Black INCASA INMOBILIARIA NC- GROUP SAS $ 2.750.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 6 meses 2 Habs. 2 Baños 49 m² Apartamento en arriendo en chipichape, cali Apartamento de 49 m² ubicado en piso medio al norte de Cali. Cuenta con una habitación con baño, una 2.ª habitación mediana para cuarto de estudio o televisión, sala, balcón, baño social con ducha, cocina integral y zona de lavado. Además, ofrece un parqueadero y un depósito. *** Contactar Llamar Whatsapp",
-      "property_type": "Apartamento",
-      "zone": "Chipichape",
-      "macro_zone": "Norte",
-      "price": 2750000,
-      "bedrooms": null,
-      "bathrooms": 2,
-      "area_m2": 49,
-      "parking": null,
-      "first_seen": "2026-12-25T03:07:32+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
-      "stale": false,
-      "links": [
-        {
-          "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-chipichape-cali/193893489"
-        }
-      ],
-      "sources": [
-        "FincaRaíz"
       ],
       "source_count": 1
     },
@@ -2314,7 +2351,7 @@
       "area_m2": 140,
       "parking": 3,
       "first_seen": "2026-11-02T15:53:34+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
@@ -2324,34 +2361,6 @@
       ],
       "sources": [
         "Ciencuadras"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "43f5e38255ab26ff",
-      "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-valle-del-lili-cali/194737741",
-      "title": "Black Black Tinmo Agencia Inmobiliaria Digital $ 3.000.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 19 días 2 Habs.",
-      "description": "Black Black Tinmo Agencia Inmobiliaria Digital $ 3.000.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 19 días 2 Habs. 2 Baños 75 m² Apartamento en arriendo en valle del lili, cali APARTAMENTO EN ALQUILER, C.R TITANIO, VALLE DEL LILI Moderno Apartamento para estrenar, ubicado en el piso 12 con hermosa vista exterior en uno de los conjuntos más completos del sur de Cali, 2 amplias alcobas. La habitación principal cuenta con baño privado y vestier; además, dispone de un espacio versáti",
-      "property_type": "Apartamento",
-      "zone": "Valle del Lili",
-      "macro_zone": "Sur",
-      "price": 3000000,
-      "bedrooms": null,
-      "bathrooms": 2,
-      "area_m2": 75,
-      "parking": 1,
-      "first_seen": "2026-12-31T02:42:49+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
-      "stale": false,
-      "links": [
-        {
-          "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-valle-del-lili-cali/194737741"
-        }
-      ],
-      "sources": [
-        "FincaRaíz"
       ],
       "source_count": 1
     },
@@ -2370,7 +2379,7 @@
       "area_m2": 86,
       "parking": 3,
       "first_seen": "2026-12-29T23:39:04+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
@@ -2380,34 +2389,6 @@
       ],
       "sources": [
         "Ciencuadras"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "8ebbe3d158e134ae",
-      "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-flora-industrial-cali/194687323",
-      "title": "Black Black INCASA INMOBILIARIA NC- GROUP SAS $ 3.300.000 Apartamento en Cali, Valle del cauca Publicado hace 1 mes 3 Habs. 2 Baños 90 m² Apartamento",
-      "description": "Black Black INCASA INMOBILIARIA NC- GROUP SAS $ 3.300.000 Apartamento en Cali, Valle del cauca Publicado hace 1 mes 3 Habs. 2 Baños 90 m² Apartamento en arriendo en flora industrial, cali Se arrienda espectacular apartamento en el barrio La Flora, con un área de 90 m², ubicado en un piso alto. Cuenta con 3 alcobas, 2 baños, amplia sala-comedor, balcón, cocina integral y zona de oficios. Dispone de parqueadero propio cubierto. El conjunto residencial ofrece excelentes zonas comunes, como piscinas, salón social, jueg",
-      "property_type": "Apartamento",
-      "zone": "La Flora",
-      "macro_zone": "Norte",
-      "price": 3300000,
-      "bedrooms": 3,
-      "bathrooms": 2,
-      "area_m2": 90,
-      "parking": null,
-      "first_seen": "2026-12-29T18:01:15+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
-      "stale": false,
-      "links": [
-        {
-          "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-flora-industrial-cali/194687323"
-        }
-      ],
-      "sources": [
-        "FincaRaíz"
       ],
       "source_count": 1
     },
@@ -2426,7 +2407,7 @@
       "area_m2": 122,
       "parking": 3,
       "first_seen": "2026-12-16T21:44:36+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
@@ -2440,26 +2421,54 @@
       "source_count": 1
     },
     {
-      "id": "01edc5751dc0bf60",
+      "id": "457a082cb080b87e",
       "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cristales-cali/194656854",
-      "title": "Black Black Metric Inmobiliaria $ 4.000.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 1 mes 2 Habs. 2 Baños 88 m² Ap",
-      "description": "Black Black Metric Inmobiliaria $ 4.000.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 1 mes 2 Habs. 2 Baños 88 m² Apartamento en arriendo en cristales, cali Lindísimo apartamento para estrenar, ubicado en piso alto, en exclusivo condominio del tradicional barrio Santa Isabel, en pleno corazón de la zona médica de Cali. Un espacio moderno, iluminado y con una agradable orientación hacia el sol de la mañana. Área: 88,26 m² Distribución: * Sala comedor con acceso al balcón. * Cocina a",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-juanambu-cali/194543534",
+      "title": "Black Black TATIANA QUINTERO $ 3.980.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 1 mes 3 Habs. 2 Baños 126 m² Apar",
+      "description": "Black Black TATIANA QUINTERO $ 3.980.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 1 mes 3 Habs. 2 Baños 126 m² Apartamento en arriendo en juanambu, cali ARRIENDO Canon: $3.980.000 Metros Cuadrados: 126 Estrato: 5 Cuartos: 3 Cuartos de baño: 2 Arriendo Apartamento en Juanambu de 126m2 , en cuarto piso con ascensor, distribuido así: cocina integral, zona de ropas independiente, habitación de servicio, sala-comedor, 3 habitaciones, la principal con baño, baño social, parqueadero para",
       "property_type": "Apartamento",
-      "zone": "Cristales",
-      "macro_zone": "Oeste",
-      "price": 4000000,
-      "bedrooms": null,
+      "zone": "Juanambú",
+      "macro_zone": "Norte",
+      "price": 3980000,
+      "bedrooms": 3,
       "bathrooms": 2,
-      "area_m2": 88,
+      "area_m2": 126,
       "parking": null,
-      "first_seen": "2026-12-31T02:42:49+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "first_seen": "2026-12-04T08:37:43+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
           "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cristales-cali/194656854"
+          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-juanambu-cali/194543534"
+        }
+      ],
+      "sources": [
+        "FincaRaíz"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "7246f1ae472ad454",
+      "source": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-ciudad-jardin-cali/194569375",
+      "title": "Oportunidad Black Black María Elena Losada Giraldo $ 4.100.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 1 mes 2 Hab",
+      "description": "Oportunidad Black Black María Elena Losada Giraldo $ 4.100.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 1 mes 2 Habs. 2 Baños 90 m² Apartamento en arriendo en ciudad jardin, cali Descubra la oportunidad de vivir en un luminoso y moderno apartamento en arriendo, ubicado en la prestigiosa zona de Ciudad Jardín, Cali, Valle del Cauca. Esta propiedad, con una antigüedad de entre 1 año, ofrece un estilo de vida contemporáneo y funcional, ideal para quienes buscan comodidad y serenidad ",
+      "property_type": "Apartamento",
+      "zone": "Ciudad Jardín",
+      "macro_zone": "Sur",
+      "price": 4100000,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "area_m2": 90,
+      "parking": 2,
+      "first_seen": "2026-12-20T00:58:09+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
+      "stale": false,
+      "links": [
+        {
+          "source": "FincaRaíz",
+          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-ciudad-jardin-cali/194569375"
         }
       ],
       "sources": [
@@ -2482,7 +2491,7 @@
       "area_m2": 126,
       "parking": 2,
       "first_seen": "2026-12-10T09:38:20+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
@@ -2496,26 +2505,26 @@
       "source_count": 1
     },
     {
-      "id": "1d0f72c20c222c4c",
+      "id": "a9db01112122622e",
       "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-granada-cali/194753462",
-      "title": "Apartamento en Arriendo en Granada, Cali",
-      "description": "Plusag SAS Inmobiliaria $ 4.300.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 15 días 4 Habs. 4 Baños 178 m² Apartamento en arriendo en granada, cali Eleva tu estilo de vida en el corazón de Granada, uno de los sectores más exclusivos y vibrantes de Cali. Por un canon mensual de $4.300.000, este sofisticado apartamento de lujo te ofrece la versatilidad de elegirlo completamente amoblado o sin amoblar, adaptándose perfectamente a tu ritmo de vida y preferencias. Desde el momento en ",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bochalema-cali/194490974",
+      "title": "Apartamento en Arriendo en Bochalema, Cali",
+      "description": "BIENES Y SOLUCIONES $ 4.500.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 2 meses 2 Habs. 3 Baños 115 m² Apartamento en arriendo en bochalema, cali Descubra la oportunidad de estrenar un apartamento moderno, amplio y con todas las comodidades en el exclusivo sector de Valle de Lili, Cali. Este inmueble de 100 metros cuadrados ha sido diseñado para ofrecer un espacio acogedor y funcional para usted y su familia. El corazón de este hogar es su cocina, equipada con una hermosa barra e",
       "property_type": "Apartamento",
-      "zone": "Granada",
-      "macro_zone": "Norte",
-      "price": 4300000,
+      "zone": "Bochalema",
+      "macro_zone": "Sur",
+      "price": 4500000,
       "bedrooms": null,
-      "bathrooms": 4,
-      "area_m2": 178,
+      "bathrooms": 3,
+      "area_m2": 115,
       "parking": null,
-      "first_seen": "2026-12-31T02:42:49+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "first_seen": "2026-12-18T06:35:59+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
           "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-granada-cali/194753462"
+          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bochalema-cali/194490974"
         }
       ],
       "sources": [
@@ -2552,26 +2561,26 @@
       "source_count": 1
     },
     {
-      "id": "c798d2cb639b93c9",
+      "id": "458db812aa5594db",
       "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cartagena-de-indias-cali/193419677",
-      "title": "Black Black ALFA FINCA RAIZ INMOBILIARIA SAS $ 5.000.000 + $ 1.020.000 admin Apartamento en Cali, Valle del cauca Publicado hace 10 meses 3 Habs. 2 Ba",
-      "description": "Black Black ALFA FINCA RAIZ INMOBILIARIA SAS $ 5.000.000 + $ 1.020.000 admin Apartamento en Cali, Valle del cauca Publicado hace 10 meses 3 Habs. 2 Baños 110 m² Apartamento en arriendo en cartagena de indias, cali LM - Se alquila apartamento en Cartegena de Indias en Sector Los Morros, segundo piso con tres habitaciones, dos baños, cocina integral. zona de oficios, balcon con vista interna y externa, parqueadero, edificio con politicas familiariares - no alquiler turistico, contrato 6 meses, amoblado. No incluye se",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-versalles-cali/194357099",
+      "title": "Black Black BIENCO SAS $ 4.500.000 Apartamento en Cali, Valle del cauca Publicado hace 2 meses 3 Habs. 3 Baños 170 m² Apartamento en arriendo en versa",
+      "description": "Black Black BIENCO SAS $ 4.500.000 Apartamento en Cali, Valle del cauca Publicado hace 2 meses 3 Habs. 3 Baños 170 m² Apartamento en arriendo en versalles, cali Cod 128151 Bienco alquila hermoso apartamento piso 2 con ascensor ubicado al Norte de Cali. Consta de amplia sala comedor con terraza que le brinda iluminación y ventilación natural,baño social, cocina integral con mobiliarios de almacenamiento, habitación de servicio con baño privado, 3 habitaciones con closet la principal con baño privado,área de oficios ",
       "property_type": "Apartamento",
-      "zone": "Cali (zona por confirmar)",
-      "macro_zone": "Otra zona de Cali",
-      "price": 5000000,
-      "bedrooms": null,
-      "bathrooms": 2,
-      "area_m2": 110,
+      "zone": "Versalles",
+      "macro_zone": "Norte",
+      "price": 4500000,
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "area_m2": 170,
       "parking": null,
-      "first_seen": "2026-12-21T08:55:21+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "first_seen": "2026-12-16T01:12:19+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
           "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cartagena-de-indias-cali/193419677"
+          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-versalles-cali/194357099"
         }
       ],
       "sources": [
@@ -2594,7 +2603,7 @@
       "area_m2": 74,
       "parking": 2,
       "first_seen": "2026-12-30T21:24:25+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
@@ -2611,8 +2620,8 @@
       "id": "2d2c7793e9ab738d",
       "source": "FincaRaíz",
       "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-santa-monica-cali/194770015",
-      "title": "Gold Gold $ 5.500.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 10 días 1 Hab 2 Baños 76 m² Apartamento en arriendo",
-      "description": "Gold Gold $ 5.500.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 10 días 1 Hab 2 Baños 76 m² Apartamento en arriendo en santa monica, cali TRIALTO EN SANTA MONICA Nuevo y hermoso apartamento en Santa Monica- Oeste en Conjunto Cerrado, con ascensor, 76 mts distribuidos en: ✔️ 1 alcoba ( con closet) ✔️ 2 Baños con calentador ✔️ Star de TV ✔️Zona de oficios independiente ✔️ Amplia Sala-Comedor con vista a la Montaña ✔️ Cocina integral con estufa y horno a gas. ✔️ Habitación principal c",
+      "title": "Gold Gold $ 5.500.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 11 días 1 Hab 2 Baños 76 m² Apartamento en arriendo",
+      "description": "Gold Gold $ 5.500.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 11 días 1 Hab 2 Baños 76 m² Apartamento en arriendo en santa monica, cali TRIALTO EN SANTA MONICA Nuevo y hermoso apartamento en Santa Monica- Oeste en Conjunto Cerrado, con ascensor, 76 mts distribuidos en: ✔️ 1 alcoba ( con closet) ✔️ 2 Baños con calentador ✔️ Star de TV ✔️Zona de oficios independiente ✔️ Amplia Sala-Comedor con vista a la Montaña ✔️ Cocina integral con estufa y horno a gas. ✔️ Habitación principal c",
       "property_type": "Apartamento",
       "zone": "Chipichape",
       "macro_zone": "Norte",
@@ -2622,7 +2631,7 @@
       "area_m2": 76,
       "parking": null,
       "first_seen": "2026-12-21T18:57:47+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
@@ -2636,26 +2645,26 @@
       "source_count": 1
     },
     {
-      "id": "ead55ff89ee77f92",
+      "id": "a9a62456ef435d73",
       "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-ciudad-jardin-cali/194748415",
-      "title": "Bajó de precio Black Black BIENCO SAS $ 5.500.000 Apartamento en Cali, Valle del cauca Publicado hace 16 días 3 Habs. 3 Baños 160 m² Apartamento en ar",
-      "description": "Bajó de precio Black Black BIENCO SAS $ 5.500.000 Apartamento en Cali, Valle del cauca Publicado hace 16 días 3 Habs. 3 Baños 160 m² Apartamento en arriendo en ciudad jardin, cali Codigo web 129293 Bienco alquila Apartamento en exclusivo barrio de ciudad jardin, ubicado en 4to piso con ascensor y con aproximadamente 160 m², ideal para quienes buscan amplitud, comodidad y excelentes espacios. Cuenta con amplia sala-comedor con acceso a balcón, cocina integral con acabados modernos, baño social, zona de oficios, Disp",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-santa-monica-cali/194635606",
+      "title": "Black Black URIBIENES $ 5.500.000 Apartamento en Cali, Valle del cauca Publicado hace 1 mes 1 Hab 2 Baños 88 m² Apartamento en arriendo en santa monic",
+      "description": "Black Black URIBIENES $ 5.500.000 Apartamento en Cali, Valle del cauca Publicado hace 1 mes 1 Hab 2 Baños 88 m² Apartamento en arriendo en santa monica, cali web: 220439 ¡Vive la exclusividad en Trialto Santa Mónica residencial, norte de Cali! Este moderno apartamento de lujo ofrece amplios espacios iluminados, cocina integral abierta de diseño, sala-comedor con balcón panorámico, zona de ropas independiente y parqueadero privado cubierto. Disfruta amenidades tipo club: piscina, gimnasio equipado, sauna, turco, sal",
       "property_type": "Apartamento",
-      "zone": "Ciudad Jardín",
-      "macro_zone": "Sur",
+      "zone": "Santa Mónica",
+      "macro_zone": "Norte",
       "price": 5500000,
-      "bedrooms": 3,
-      "bathrooms": 3,
-      "area_m2": 160,
+      "bedrooms": 1,
+      "bathrooms": 2,
+      "area_m2": 88,
       "parking": null,
-      "first_seen": "2026-12-16T21:44:36+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "first_seen": "2026-12-30T06:28:17+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
           "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-ciudad-jardin-cali/194748415"
+          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-santa-monica-cali/194635606"
         }
       ],
       "sources": [
@@ -2667,8 +2676,8 @@
       "id": "ee15d41ccbe327b5",
       "source": "FincaRaíz",
       "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cali/194721634",
-      "title": "Oportunidad $ 5.600.000 + $ 800.000 admin Apartamento en Cali, Valle del cauca Publicado hace 23 días 2 Habs. 2 Baños 141 m² Apartamento en arriendo e",
-      "description": "Oportunidad $ 5.600.000 + $ 800.000 admin Apartamento en Cali, Valle del cauca Publicado hace 23 días 2 Habs. 2 Baños 141 m² Apartamento en arriendo en cali APARTAMENTO EN VENTA Y AlQUILER EN NORMANDIA | 141 M² | GARAJE DOBLE Y DOS DEPÓSITOS Apartamento ubicado en tercer piso, con espacios abiertos y una distribución cómoda para familias o compradores que buscan una opción de inversión. La sala comedor se integra con la cocina moderna abierta y tiene acceso al balcón con vista a la piscina. Los pisos, la cocina y l",
+      "title": "Oportunidad $ 5.600.000 + $ 800.000 admin Apartamento en Cali, Valle del cauca Publicado hace 24 días 2 Habs. 2 Baños 141 m² Apartamento en arriendo e",
+      "description": "Oportunidad $ 5.600.000 + $ 800.000 admin Apartamento en Cali, Valle del cauca Publicado hace 24 días 2 Habs. 2 Baños 141 m² Apartamento en arriendo en cali APARTAMENTO EN VENTA Y AlQUILER EN NORMANDIA | 141 M² | GARAJE DOBLE Y DOS DEPÓSITOS Apartamento ubicado en tercer piso, con espacios abiertos y una distribución cómoda para familias o compradores que buscan una opción de inversión. La sala comedor se integra con la cocina moderna abierta y tiene acceso al balcón con vista a la piscina. Los pisos, la cocina y l",
       "property_type": "Apartamento",
       "zone": "Cali (zona por confirmar)",
       "macro_zone": "Otra zona de Cali",
@@ -2678,12 +2687,40 @@
       "area_m2": 141,
       "parking": null,
       "first_seen": "2027-01-01T00:36:02+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
           "source": "FincaRaíz",
           "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cali/194721634"
+        }
+      ],
+      "sources": [
+        "FincaRaíz"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "1a6b794decd8f28b",
+      "source": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-santa-teresita-cali/194423347",
+      "title": "Negociable Black Black Mafer Gracia $ 6.200.000 + $ 1.800.000 admin Apartamento en Cali, Valle del cauca Publicado hace 2 meses 6 Habs. 7 Baños 270 m²",
+      "description": "Negociable Black Black Mafer Gracia $ 6.200.000 + $ 1.800.000 admin Apartamento en Cali, Valle del cauca Publicado hace 2 meses 6 Habs. 7 Baños 270 m² Apartamento en arriendo en santa teresita, cali Alquilo amplio apartamento canon $6'200.000 mas $1'800.000 de admon , funcional con 4 habitaciones principales todas con baño y closet, la principal con dos vestiers , tiene un area de 270 metros , muy bien ubicado en el barrio Santa Teresita, en el oeste de la ciudad, cada baño social para visitas, Amplio balcón que pr",
+      "property_type": "Apartamento",
+      "zone": "Santa Teresita",
+      "macro_zone": "Oeste",
+      "price": 6200000,
+      "bedrooms": 4,
+      "bathrooms": 7,
+      "area_m2": 270,
+      "parking": null,
+      "first_seen": "2026-10-19T21:03:09+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
+      "stale": false,
+      "links": [
+        {
+          "source": "FincaRaíz",
+          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-santa-teresita-cali/194423347"
         }
       ],
       "sources": [
@@ -2706,7 +2743,7 @@
       "area_m2": 147,
       "parking": 5,
       "first_seen": "2026-12-12T11:06:14+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
@@ -2720,54 +2757,26 @@
       "source_count": 1
     },
     {
-      "id": "fa7391180271072f",
+      "id": "b7b8c79c6c1b6045",
       "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cali/193824492",
-      "title": "Black Black SEBASTIAN ESCOBAR $ 9.000.000 Apartamento en Cali, Valle del cauca Publicado hace 6 meses 4 Habs. 4 Baños 700 m² Apartamento en arriendo e",
-      "description": "Black Black SEBASTIAN ESCOBAR $ 9.000.000 Apartamento en Cali, Valle del cauca Publicado hace 6 meses 4 Habs. 4 Baños 700 m² Apartamento en arriendo en cali Penthouse en Venta o Alquiler – Oeste de Cali, Barrio Santa Teresita Ubicación privilegiada: Calle 6 Oeste No. 1C-25, Edificio Los Cristales del Río I, barrio Santa Teresita, una de las zonas más exclusivas y valorizadas del Oeste de Cali. La propiedad se encuentra estratégicamente ubicada detrás de la Librería Nacional de Santa Teresita, muy cerca de la Avenid",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-juanambu-cali/194369526",
+      "title": "Black Black CONCRETAR INMOBILIARIA SAS $ 6.900.000 Apartamento en Cali, Valle del cauca Publicado hace 2 meses 4 Habs. 5 Baños 227 m² Apartamento en a",
+      "description": "Black Black CONCRETAR INMOBILIARIA SAS $ 6.900.000 Apartamento en Cali, Valle del cauca Publicado hace 2 meses 4 Habs. 5 Baños 227 m² Apartamento en arriendo en juanambu, cali Descubra este hermoso apartamento en el codiciado barrio Juanambu, una de las zonas más exclusivas de la ciudad. Con un generoso área de 227 m², este inmueble se encuentra en el cuarto piso de un edificio moderno con ascensor, ofreciendo una distribución ideal para el confort familiar. Cuenta con cuatro amplias alcobas, cada una dotada de air",
       "property_type": "Apartamento",
-      "zone": "Cristales",
-      "macro_zone": "Oeste",
-      "price": 9000000,
-      "bedrooms": null,
-      "bathrooms": 4,
-      "area_m2": 700,
-      "parking": null,
-      "first_seen": "2026-12-29T09:36:50+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
-      "stale": false,
-      "links": [
-        {
-          "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cali/193824492"
-        }
-      ],
-      "sources": [
-        "FincaRaíz"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "a512d3d4005437ed",
-      "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-ciudad-jardin-cali/194076806",
-      "title": "Bajó de precio Black Black Maria Carolina Andrade $ 9.500.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 4 meses 3 Ha",
-      "description": "Bajó de precio Black Black Maria Carolina Andrade $ 9.500.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 4 meses 3 Habs. 5 Baños 231 m² Apartamento en arriendo en ciudad jardin, cali En uno de los condominios más privilegiados del sur de Cali, este apto de 231 mts con una vista maravillosa cuenta con Sala comedor integrada a la terraza principal haciendo más amplio los espacios; Cocina abierta, Baño social, Sala de TV, y Estudio. Sus Tres habitaciones son muy iluminadas y todas tien",
-      "property_type": "Apartamento",
-      "zone": "Ciudad Jardín",
-      "macro_zone": "Sur",
-      "price": 9500000,
+      "zone": "Juanambú",
+      "macro_zone": "Norte",
+      "price": 6900000,
       "bedrooms": null,
       "bathrooms": 5,
-      "area_m2": 231,
-      "parking": 3,
-      "first_seen": "2026-11-23T21:26:04+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "area_m2": 227,
+      "parking": null,
+      "first_seen": "2026-12-07T21:54:46+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
           "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-ciudad-jardin-cali/194076806"
+          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-juanambu-cali/194369526"
         }
       ],
       "sources": [
@@ -2776,26 +2785,26 @@
       "source_count": 1
     },
     {
-      "id": "e47a75e50b5545d7",
+      "id": "69e132487e5090ac",
       "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cristales-cali/194518231",
-      "title": "Black Black RENTA INMOBILIARIA S.A.S. $ 12.500.000 Apartamento en Cali, Valle del cauca Publicado hace 1 mes 3 Habs. 4 Baños 400 m² Apartamento en arr",
-      "description": "Black Black RENTA INMOBILIARIA S.A.S. $ 12.500.000 Apartamento en Cali, Valle del cauca Publicado hace 1 mes 3 Habs. 4 Baños 400 m² Apartamento en arriendo en cristales, cali Tipo de Inmueble: Penthouse Tríplex Ubicación: Cristales Área Total: 400 m² Niveles: 3 pisos DISTRIBUCIÓN Y ESPACIOS Habitaciones y Espacios Adaptados: * Habitación principal con walking closet y baño privado (equipado con tina/bañera con vista panorámica, ducha independiente y acabados en mármol). * Habitación de huéspedes. * Oficina / estudi",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-juanambu-cali/194527947",
+      "title": "Black Black Metric Inmobiliaria $ 14.500.000 + $ 4.500.000 admin Apartamento en Cali, Valle del cauca Publicado hace 1 mes 4 Habs. 5 Baños 720 m² Apar",
+      "description": "Black Black Metric Inmobiliaria $ 14.500.000 + $ 4.500.000 admin Apartamento en Cali, Valle del cauca Publicado hace 1 mes 4 Habs. 5 Baños 720 m² Apartamento en arriendo en juanambu, cali Disponible para entrega a partir del 5 de enero 2027. Semi AMOBLADO. Lujoso Penthouse ubicado cerca del corazón de la vida nocturna de Cali, restaurantes, bares y centros comerciales. Con mas de 700 m2 distribuidos en 3 niveles ofrece diferentes ambientes, terraza privada tipo Zen, jacuzzi, turco, gimnasio, deck flotante, además d",
       "property_type": "Apartamento",
-      "zone": "Cristales",
-      "macro_zone": "Oeste",
-      "price": 12500000,
+      "zone": "Juanambú",
+      "macro_zone": "Norte",
+      "price": 14500000,
       "bedrooms": null,
-      "bathrooms": 4,
-      "area_m2": 400,
-      "parking": null,
-      "first_seen": "2026-12-29T09:36:50+00:00",
-      "last_seen": "2027-01-01T00:36:02+00:00",
+      "bathrooms": 5,
+      "area_m2": 720,
+      "parking": 6,
+      "first_seen": "2026-12-28T06:34:33+00:00",
+      "last_seen": "2027-01-01T08:20:24+00:00",
       "stale": false,
       "links": [
         {
           "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cristales-cali/194518231"
+          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-juanambu-cali/194527947"
         }
       ],
       "sources": [
@@ -3364,34 +3373,6 @@
       "source_count": 1
     },
     {
-      "id": "082eaa24093ee8d7",
-      "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-el-poblado-i-cali/194751017",
-      "title": "Black Black BIENCO SAS $ 860.000 Apartamento en Cali, Valle del cauca Publicado hace 14 días 1 Hab 1 Baño 50 m² Apartamento en arriendo en el poblado",
-      "description": "Black Black BIENCO SAS $ 860.000 Apartamento en Cali, Valle del cauca Publicado hace 14 días 1 Hab 1 Baño 50 m² Apartamento en arriendo en el poblado i, cali Cod Web 129180 Se arrienda hermoso apartamento de un solo ambiente, ideal para quienes buscan comodidad y tranquilidad. Cuenta con un baño totalmente enchapado, cocina tradicional con divisiones y espacios de almacenamiento en la parte inferior, habitación amplia y un espacio cómodo para sala-comedor. Además, dispone de una terraza bastante amplia, desde donde",
-      "property_type": "Apartamento",
-      "zone": "El Poblado",
-      "macro_zone": "Este",
-      "price": 860000,
-      "bedrooms": 1,
-      "bathrooms": 1,
-      "area_m2": 50,
-      "parking": null,
-      "first_seen": "2026-12-20T00:58:09+00:00",
-      "last_seen": "2026-12-30T21:24:25+00:00",
-      "stale": true,
-      "links": [
-        {
-          "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-el-poblado-i-cali/194751017"
-        }
-      ],
-      "sources": [
-        "FincaRaíz"
-      ],
-      "source_count": 1
-    },
-    {
       "id": "2d6142917153faae",
       "source": "A&C Inmobiliarios",
       "url": "https://aycinmobiliarios.com/inmueble/apartaestudio-en-arriendo-urbanizacion-la-flora-cali_3633",
@@ -3644,6 +3625,34 @@
       "source_count": 1
     },
     {
+      "id": "5b265f927585d6a1",
+      "source": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-benjamin-herrera-cali/193936150",
+      "title": "Black Black CASANET SAS $ 1.000.000 Apartamento en Cali, Valle del cauca Publicado hace 6 meses 2 Habs. 1 Baño 50 m² Apartamento en arriendo en benjam",
+      "description": "Black Black CASANET SAS $ 1.000.000 Apartamento en Cali, Valle del cauca Publicado hace 6 meses 2 Habs. 1 Baño 50 m² Apartamento en arriendo en benjamin herrera, cali Descubre la oportunidad de estrenar un cómodo apartamento ubicado en una zona comercial de gran dinamismo. Este atractivo inmueble, con apenas tres años de antigüedad, cuenta con dos amplias habitaciones que brindan un ambiente ideal para el descanso y la privacidad. La luminosa sala comedor se integra perfectamente con una cocina semi integral a gas,",
+      "property_type": "Apartamento",
+      "zone": "Cali (zona por confirmar)",
+      "macro_zone": "Otra zona de Cali",
+      "price": 1000000,
+      "bedrooms": null,
+      "bathrooms": 1,
+      "area_m2": 50,
+      "parking": null,
+      "first_seen": "2026-12-25T03:07:32+00:00",
+      "last_seen": "2027-01-01T00:36:02+00:00",
+      "stale": true,
+      "links": [
+        {
+          "source": "FincaRaíz",
+          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-benjamin-herrera-cali/193936150"
+        }
+      ],
+      "sources": [
+        "FincaRaíz"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "c48ca4adbb1ec097",
       "source": "FincaRaíz",
       "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-la-alborada-cali/194477409",
@@ -3664,6 +3673,34 @@
         {
           "source": "FincaRaíz",
           "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-la-alborada-cali/194477409"
+        }
+      ],
+      "sources": [
+        "FincaRaíz"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "569ced65b3ff8871",
+      "source": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-pance-cali/194743496",
+      "title": "Black Black BIENCO SAS $ 1.000.000 Apartamento en Cali, Valle del cauca Publicado hace 17 días 2 Habs. 2 Baños 58 m² Apartamento en arriendo en pance,",
+      "description": "Black Black BIENCO SAS $ 1.000.000 Apartamento en Cali, Valle del cauca Publicado hace 17 días 2 Habs. 2 Baños 58 m² Apartamento en arriendo en pance, cali WEB:129263 Se alquila apartamento en el conjunto residencial Tierra Linda de La Planicie, ubicado en un octavo piso con ascensor. El inmueble se encuentra en obra gris, Cuenta con dos habitaciones, espacio para cocina, dos baños, sala-comedor y balcón con excelente potencial para disfrutar de una agradable vista. La unidad residencial ofrece parqueadero comunita",
+      "property_type": "Apartamento",
+      "zone": "Pance",
+      "macro_zone": "Sur",
+      "price": 1000000,
+      "bedrooms": null,
+      "bathrooms": 2,
+      "area_m2": 58,
+      "parking": null,
+      "first_seen": "2026-12-23T22:56:43+00:00",
+      "last_seen": "2027-01-01T00:36:02+00:00",
+      "stale": true,
+      "links": [
+        {
+          "source": "FincaRaíz",
+          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-pance-cali/194743496"
         }
       ],
       "sources": [
@@ -3832,6 +3869,34 @@
         {
           "source": "FincaRaíz",
           "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-junin-cali/194636093"
+        }
+      ],
+      "sources": [
+        "FincaRaíz"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "4a5717a069ccc7ad",
+      "source": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-olimpico-cali/194731925",
+      "title": "Black Black Suma Inmobiliaria SAS $ 1.150.000 Apartamento en Cali, Valle del cauca Publicado hace 21 días 2 Habs. 1 Baño 45 m² Apartamento en arriendo",
+      "description": "Black Black Suma Inmobiliaria SAS $ 1.150.000 Apartamento en Cali, Valle del cauca Publicado hace 21 días 2 Habs. 1 Baño 45 m² Apartamento en arriendo en olimpico, cali Se alquila apartamento tercer piso (302) ubicado en el edificio Tania Vanessa, barrio olímpico. Cuenta con dos alcobas, cada una con su respectivo closet, baño social, sala comedor-amplia, cocina semi integral, zona de ropa ventilada e iluminada y parqueadero para moto. Inmueble localizado a dos cuadras de la autopista, fáciles vías de acceso y supe",
+      "property_type": "Apartamento",
+      "zone": "Cali (zona por confirmar)",
+      "macro_zone": "Otra zona de Cali",
+      "price": 1150000,
+      "bedrooms": null,
+      "bathrooms": 1,
+      "area_m2": 45,
+      "parking": null,
+      "first_seen": "2026-12-11T20:53:46+00:00",
+      "last_seen": "2027-01-01T00:36:02+00:00",
+      "stale": true,
+      "links": [
+        {
+          "source": "FincaRaíz",
+          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-olimpico-cali/194731925"
         }
       ],
       "sources": [
@@ -4301,34 +4366,6 @@
       "source_count": 1
     },
     {
-      "id": "aadbedc2fa7542b5",
-      "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-canaveralejo-cali/194730763",
-      "title": "Black Black EMPORIO BIENES Y CAPITALES S.A.S $ 1.300.000 Apartamento en Cali, Valle del cauca Publicado hace 20 días 2 Habs. 1 Baño 60 m² Apartamento",
-      "description": "Black Black EMPORIO BIENES Y CAPITALES S.A.S $ 1.300.000 Apartamento en Cali, Valle del cauca Publicado hace 20 días 2 Habs. 1 Baño 60 m² Apartamento en arriendo en cañaveralejo, cali ¡El espacio que necesitas y la ubicación que estabas buscando! Descubre este encantador apartamento de 60 m² en el tradicional barrio El Lido, una excelente opción para quienes valoran la comodidad, la amplitud y la buena ubicación. Situado en un tercer piso, te ofrece una agradable sala-comedor, cocina amplia, zona de oficios, baño c",
-      "property_type": "Apartamento",
-      "zone": "Cali (zona por confirmar)",
-      "macro_zone": "Otra zona de Cali",
-      "price": 1300000,
-      "bedrooms": null,
-      "bathrooms": 1,
-      "area_m2": 60,
-      "parking": null,
-      "first_seen": "2026-12-24T17:44:46+00:00",
-      "last_seen": "2026-12-30T21:24:25+00:00",
-      "stale": true,
-      "links": [
-        {
-          "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-canaveralejo-cali/194730763"
-        }
-      ],
-      "sources": [
-        "FincaRaíz"
-      ],
-      "source_count": 1
-    },
-    {
       "id": "0c555806b3bebecb",
       "source": "A&C Inmobiliarios",
       "url": "https://aycinmobiliarios.com/inmueble/apartamento-en-arriendo-primitivo-crespo-cali_5016",
@@ -4409,6 +4446,34 @@
       ],
       "sources": [
         "Ciencuadras"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "4056a86547597b4a",
+      "source": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-evaristo-garcia-cali/194718863",
+      "title": "Black Black BIENCO SAS $ 1.300.000 Apartamento en Cali, Valle del cauca Publicado hace 24 días 2 Habs. 1 Baño 48 m² Apartamento en arriendo en evarist",
+      "description": "Black Black BIENCO SAS $ 1.300.000 Apartamento en Cali, Valle del cauca Publicado hace 24 días 2 Habs. 1 Baño 48 m² Apartamento en arriendo en evaristo garcia, cali Código web 128714. Bienco Alquila apartamento en el Conjunto Residencial Oporto, ubicado en piso once, ideal para quienes buscan comodidad y una excelente ubicación. Cuenta con cocina semiintegral, zona de oficios, sala comedor con balcón y agradable vista, espacio para estudio, un baño y dos alcobas sin clóset. La unidad dispone de parqueadero comunita",
+      "property_type": "Apartamento",
+      "zone": "Norte (barrio por confirmar)",
+      "macro_zone": "Norte",
+      "price": 1300000,
+      "bedrooms": null,
+      "bathrooms": 1,
+      "area_m2": 48,
+      "parking": null,
+      "first_seen": "2026-12-16T01:12:19+00:00",
+      "last_seen": "2027-01-01T00:36:02+00:00",
+      "stale": true,
+      "links": [
+        {
+          "source": "FincaRaíz",
+          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-evaristo-garcia-cali/194718863"
+        }
+      ],
+      "sources": [
+        "FincaRaíz"
       ],
       "source_count": 1
     },
@@ -4665,43 +4730,6 @@
       "source_count": 1
     },
     {
-      "id": "e392f2c2d429b3b5",
-      "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-las-vegas-de-comfandi-cali/194726328",
-      "title": "Black Black AB Servicios Inmobiliarios $ 1.400.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 21 días 3 Habs. 2 Baños",
-      "description": "Black Black AB Servicios Inmobiliarios $ 1.400.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 21 días 3 Habs. 2 Baños 60 m² Apartamento en arriendo en las vegas de comfandi, cali ¡APARTAMENTO EN ARRIENDO – MULTIFAMILIAR CIPRÉS! Ubicado en el sector de Vegas de Comfandi. Cómodo apartamento en tercer piso, distribuido de la siguiente manera: ✨ 3 habitaciones, dos de ellas con clóset. ✨ Habitación principal con baño privado. ✨ Sala comedor. ✨ Cocina. ✨ Baño social. ✨ Zona de oficios. ¡",
-      "property_type": "Apartamento",
-      "zone": "Cali (zona por confirmar)",
-      "macro_zone": "Otra zona de Cali",
-      "price": 1400000,
-      "bedrooms": 3,
-      "bathrooms": 2,
-      "area_m2": 60,
-      "parking": null,
-      "first_seen": "2026-12-11T03:28:14+00:00",
-      "last_seen": "2026-12-30T21:24:25+00:00",
-      "stale": true,
-      "links": [
-        {
-          "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-las-vegas-de-comfandi-cali/194726328"
-        },
-        {
-          "source": "Ciencuadras",
-          "url": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-otros-cali-3969289"
-        },
-        {
-          "source": "Ciencuadras",
-          "url": "https://www.ciencuadras.com/inmueble/apartamento-en-arriendo-en-otros-cali-3985954"
-        }
-      ],
-      "sources": [
-        "Ciencuadras",
-        "FincaRaíz"
-      ],
-      "source_count": 2
-    },
-    {
       "id": "b0a157afc6591d1b",
       "source": "FincaRaíz",
       "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-prados-del-norte-cali/192478852",
@@ -4806,34 +4834,6 @@
         {
           "source": "FincaRaíz",
           "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-ciudad-melendez-cali/194054334"
-        }
-      ],
-      "sources": [
-        "FincaRaíz"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "0ed56066f09cbba1",
-      "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-los-guayacanes-cali/194724639",
-      "title": "Black Black BIENCO SAS $ 1.500.000 Apartamento en Cali, Valle del cauca Publicado hace 21 días 2 Habs. 2 Baños 55 m² Apartamento en arriendo en los gu",
-      "description": "Black Black BIENCO SAS $ 1.500.000 Apartamento en Cali, Valle del cauca Publicado hace 21 días 2 Habs. 2 Baños 55 m² Apartamento en arriendo en los guayacanes, cali Web 128997 Bienco alquila undecimo piso con ascensor en la Gran Vía 2, el apartamento consta de sala comedor, una pequeña zona que puede servir como estudio, balcón con malla de seguridad y vista hacía el interior del conjunto, cocina semi integral, estufa empotrada, gabinetes inferiores y superiores en buen estado, zona de oficio, tendero tipo duplex, ",
-      "property_type": "Apartamento",
-      "zone": "Cali (zona por confirmar)",
-      "macro_zone": "Otra zona de Cali",
-      "price": 1500000,
-      "bedrooms": null,
-      "bathrooms": 2,
-      "area_m2": 55,
-      "parking": null,
-      "first_seen": "2026-08-16T20:39:35+00:00",
-      "last_seen": "2026-12-30T21:24:25+00:00",
-      "stale": true,
-      "links": [
-        {
-          "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-los-guayacanes-cali/194724639"
         }
       ],
       "sources": [
@@ -4974,6 +4974,34 @@
         {
           "source": "FincaRaíz",
           "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-urbanizacion-nueva-granada-cali/194802021"
+        }
+      ],
+      "sources": [
+        "FincaRaíz"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "cdfd493762ef8312",
+      "source": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-las-vegas-de-comfandi-cali/194702745",
+      "title": "Oportunidad Black Black PALACIOS AGENCIA INMOBILIARIA SAS $ 1.500.000 Apartamento en Cali, Valle del cauca Publicado hace 28 días 2 Habs. 2 Baños 60 m",
+      "description": "Oportunidad Black Black PALACIOS AGENCIA INMOBILIARIA SAS $ 1.500.000 Apartamento en Cali, Valle del cauca Publicado hace 28 días 2 Habs. 2 Baños 60 m² Apartamento en arriendo en las vegas de comfandi, cali APARTAMENTO EN ARRIENDO – SUR DE CALI, VEGAS DE CONFANDI Se arrienda amplio y cómodo apartamento ubicado en el barrio Vegas de Confandi, al sur de Cali, en una excelente zona residencial, con fácil acceso a vías principales, transporte público y establecimientos comerciales. Ubicación: Carrera 85E #54-79, Aparta",
+      "property_type": "Apartamento",
+      "zone": "Sur (barrio por confirmar)",
+      "macro_zone": "Sur",
+      "price": 1500000,
+      "bedrooms": null,
+      "bathrooms": 2,
+      "area_m2": 60,
+      "parking": null,
+      "first_seen": "2026-12-05T17:59:39+00:00",
+      "last_seen": "2027-01-01T00:36:02+00:00",
+      "stale": true,
+      "links": [
+        {
+          "source": "FincaRaíz",
+          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-las-vegas-de-comfandi-cali/194702745"
         }
       ],
       "sources": [
@@ -5206,6 +5234,34 @@
       "source_count": 1
     },
     {
+      "id": "06bb4665fc4e5e4a",
+      "source": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cachipay-cali/194726237",
+      "title": "Black Black MICASA INMOBILIARIOS SAS $ 1.600.000 Apartamento en Cali, Valle del cauca Publicado hace 22 días 2 Habs. 2 Baños 50 m² Apartamento en arri",
+      "description": "Black Black MICASA INMOBILIARIOS SAS $ 1.600.000 Apartamento en Cali, Valle del cauca Publicado hace 22 días 2 Habs. 2 Baños 50 m² Apartamento en arriendo en cachipay, cali ✨ ¡Apartamento para estrenar en Cachipay!Disfruta de este apartamento en el piso 11, con excelente iluminación natural, acabados de calidad y balcón con vista panorámica.✅ 2 habitaciones con clósets.✅ 2 baños: privado y social.✅ Amplia sala-comedor.✅ Cocina integral de full acabados, equipada con extractor.✅ Balcón con vista exterior.✅ Piso 11.✅",
+      "property_type": "Apartamento",
+      "zone": "Cachipay / Kachipay",
+      "macro_zone": "Sur",
+      "price": 1600000,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "area_m2": 50,
+      "parking": null,
+      "first_seen": "2026-12-11T03:28:14+00:00",
+      "last_seen": "2027-01-01T00:36:02+00:00",
+      "stale": true,
+      "links": [
+        {
+          "source": "FincaRaíz",
+          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cachipay-cali/194726237"
+        }
+      ],
+      "sources": [
+        "FincaRaíz"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "32736403c687613f",
       "source": "FincaRaíz",
       "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-evaristo-garcia-cali/194717324",
@@ -5346,34 +5402,6 @@
       "source_count": 1
     },
     {
-      "id": "5e2e78935b225f85",
-      "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cachipay-cali/194750435",
-      "title": "Black Black BIENCO SAS $ 1.700.000 Apartamento en Cali, Valle del cauca Publicado hace 14 días 2 Habs. 2 Baños 60 m² Apartamento en arriendo en cachip",
-      "description": "Black Black BIENCO SAS $ 1.700.000 Apartamento en Cali, Valle del cauca Publicado hace 14 días 2 Habs. 2 Baños 60 m² Apartamento en arriendo en cachipay, cali CODIGO. 129240 SE ALQUILA apartamento, al sur de la ciudad, fácil acceso, piso 12 con ascensor, escaleras de emergencia, ubicado en CONJUNTO RESIDENCIAL MANZANO, barrio Kachipay. Al interior de este hermoso apartamento encontraras 2 habitaciones, una con closet, principal con baño y Vestier, sala comedor, balcón con ventanal en vidrio corredizo que brinda vis",
-      "property_type": "Apartamento",
-      "zone": "Bochalema",
-      "macro_zone": "Sur",
-      "price": 1700000,
-      "bedrooms": 2,
-      "bathrooms": 2,
-      "area_m2": 60,
-      "parking": null,
-      "first_seen": "2026-12-30T15:11:10+00:00",
-      "last_seen": "2026-12-30T21:24:25+00:00",
-      "stale": true,
-      "links": [
-        {
-          "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cachipay-cali/194750435"
-        }
-      ],
-      "sources": [
-        "FincaRaíz"
-      ],
-      "source_count": 1
-    },
-    {
       "id": "e9fe7f20707faac5",
       "source": "FincaRaíz",
       "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bochalema-cali/194785195",
@@ -5394,6 +5422,34 @@
         {
           "source": "FincaRaíz",
           "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bochalema-cali/194785195"
+        }
+      ],
+      "sources": [
+        "FincaRaíz"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "32b3241c26bddde0",
+      "source": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-villa-colombia-cali/194745160",
+      "title": "Black Black BIENCO SAS $ 1.700.000 Apartamento en Cali, Valle del cauca Publicado hace 16 días 2 Habs. 2 Baños 66 m² Apartamento en arriendo en villa",
+      "description": "Black Black BIENCO SAS $ 1.700.000 Apartamento en Cali, Valle del cauca Publicado hace 16 días 2 Habs. 2 Baños 66 m² Apartamento en arriendo en villa colombia, cali WEB 129103 ¡Hermoso apartamento en alquiler en el Conjunto Residencial Tierra Linda del Lago! Ubicado en un piso 9 con ascensor, este apartamento ofrece espacios funcionales, acabados modernos y una excelente distribución, ideales para disfrutar de comodidad y tranquilidad. Cuenta con una acogedora sala-comedor integrada con zona de estudio, cocina con ",
+      "property_type": "Apartamento",
+      "zone": "Cali (zona por confirmar)",
+      "macro_zone": "Otra zona de Cali",
+      "price": 1700000,
+      "bedrooms": null,
+      "bathrooms": 2,
+      "area_m2": 66,
+      "parking": null,
+      "first_seen": "2026-12-16T01:12:19+00:00",
+      "last_seen": "2027-01-01T00:36:02+00:00",
+      "stale": true,
+      "links": [
+        {
+          "source": "FincaRaíz",
+          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-villa-colombia-cali/194745160"
         }
       ],
       "sources": [
@@ -5654,34 +5710,6 @@
       "source_count": 1
     },
     {
-      "id": "f3805785655c64fa",
-      "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bochalema-cali/192850936",
-      "title": "Black Black Plusag SAS Inmobiliaria $ 1.800.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 1 año 2 Habs. 2 Baños 60 m",
-      "description": "Black Black Plusag SAS Inmobiliaria $ 1.800.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 1 año 2 Habs. 2 Baños 60 m² Apartamento en arriendo en bochalema, cali Descubre este espectacular apartamento en arriendo, ubicado en el exclusivo sector de Guayacan, Cali, Valle del Cauca. Una propiedad de 60 m² construidos, ideal para quienes buscan actualizar su estilo de vida en un espacio moderno y funcional, con la ventaja de ser una construcción de menos de un año de antigüedad que gara",
-      "property_type": "Apartamento",
-      "zone": "Bochalema",
-      "macro_zone": "Sur",
-      "price": 1800000,
-      "bedrooms": null,
-      "bathrooms": 2,
-      "area_m2": 60,
-      "parking": null,
-      "first_seen": "2026-12-18T06:35:59+00:00",
-      "last_seen": "2026-12-30T21:24:25+00:00",
-      "stale": true,
-      "links": [
-        {
-          "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bochalema-cali/192850936"
-        }
-      ],
-      "sources": [
-        "FincaRaíz"
-      ],
-      "source_count": 1
-    },
-    {
       "id": "a0aa0e81d549bf9e",
       "source": "A&C Inmobiliarios",
       "url": "https://aycinmobiliarios.com/inmueble/apartamento-en-arriendo-tierralinda-cali_5035",
@@ -5730,34 +5758,6 @@
         {
           "source": "FincaRaíz",
           "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-centenario-cali/193143797"
-        }
-      ],
-      "sources": [
-        "FincaRaíz"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "eb4b1ccbb277dcde",
-      "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-las-vegas-de-comfandi-cali/194776578",
-      "title": "Black Black MICASA INMOBILIARIOS SAS $ 1.800.000 Apartamento en Cali, Valle del cauca Publicado hace 8 días 3 Habs. 2 Baños 62 m² Apartamento en arrie",
-      "description": "Black Black MICASA INMOBILIARIOS SAS $ 1.800.000 Apartamento en Cali, Valle del cauca Publicado hace 8 días 3 Habs. 2 Baños 62 m² Apartamento en arriendo en las vegas de comfandi, cali ✨ ¡Tu nuevo hogar te está esperando! ✨ Conoce este apartamento de 56 m², ubicado en el Conjunto Residencial Belaterra Tempus, en el sector de Las Vegas del Lili, al sur de Cali. Un espacio con excelente distribución, acabados de calidad y una agradable vista panorámica. Características del inmueble: ✅ Área: 56 m². ✅ 3 habitaciones co",
-      "property_type": "Apartamento",
-      "zone": "Valle del Lili",
-      "macro_zone": "Sur",
-      "price": 1800000,
-      "bedrooms": 3,
-      "bathrooms": 2,
-      "area_m2": 62,
-      "parking": null,
-      "first_seen": "2026-12-30T21:24:25+00:00",
-      "last_seen": "2026-12-30T21:24:25+00:00",
-      "stale": true,
-      "links": [
-        {
-          "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-las-vegas-de-comfandi-cali/194776578"
         }
       ],
       "sources": [
@@ -5878,34 +5878,6 @@
       "source_count": 1
     },
     {
-      "id": "64f4f56a86259186",
-      "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-valle-del-lili-cali/194741638",
-      "title": "Black Black ABC Inmobiliaria $ 1.900.000 Apartamento en Cali, Valle del cauca Publicado hace 16 días 2 Habs. 2 Baños 77 m² Apartamento en arriendo en",
-      "description": "Black Black ABC Inmobiliaria $ 1.900.000 Apartamento en Cali, Valle del cauca Publicado hace 16 días 2 Habs. 2 Baños 77 m² Apartamento en arriendo en valle del lili, cali En el corazón de Valle del Lili, una de las zonas más destacadas de la Zona Sur de Cali, se encuentra este moderno apartamento de 77 m², que ofrece un entorno ideal para quienes buscan un espacio funcional y acogedor. Este inmueble, situado en un estrato 4, se beneficia de su ubicación estratégica, que garantiza fácil acceso a importantes vías de ",
-      "property_type": "Apartamento",
-      "zone": "Valle del Lili",
-      "macro_zone": "Sur",
-      "price": 1900000,
-      "bedrooms": null,
-      "bathrooms": 2,
-      "area_m2": 77,
-      "parking": null,
-      "first_seen": "2026-12-24T03:14:57+00:00",
-      "last_seen": "2026-12-30T21:24:25+00:00",
-      "stale": true,
-      "links": [
-        {
-          "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-valle-del-lili-cali/194741638"
-        }
-      ],
-      "sources": [
-        "FincaRaíz"
-      ],
-      "source_count": 1
-    },
-    {
       "id": "01b959bff833fcfa",
       "source": "FincaRaíz",
       "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bochalema-cali/194656418",
@@ -5926,6 +5898,34 @@
         {
           "source": "FincaRaíz",
           "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bochalema-cali/194656418"
+        }
+      ],
+      "sources": [
+        "FincaRaíz"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "0f4174209c290469",
+      "source": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-la-selva-cali/194495978",
+      "title": "Black Black MICASA INMOBILIARIOS SAS $ 2.000.000 Apartamento en Cali, Valle del cauca Publicado hace 1 mes 2 Habs. 2 Baños 58 m² Apartamento en arrien",
+      "description": "Black Black MICASA INMOBILIARIOS SAS $ 2.000.000 Apartamento en Cali, Valle del cauca Publicado hace 1 mes 2 Habs. 2 Baños 58 m² Apartamento en arriendo en la selva, cali ✨? ¡Tu nuevo hogar te está esperando! ?✨ Apartamento para estrenar con todo lo que necesitas para vivir cómodo y tranquilo: 58m² bien distribuidos para que aproveches cada espacio. 2 habitaciones ideales para tu familia, tu espacio de trabajo o visitas. 2 baños modernos y funcionales. Amplia zona de sala-comedor Práctica zona de lavandería para ma",
+      "property_type": "Apartamento",
+      "zone": "Cali (zona por confirmar)",
+      "macro_zone": "Otra zona de Cali",
+      "price": 2000000,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "area_m2": 58,
+      "parking": null,
+      "first_seen": "2026-12-23T17:17:24+00:00",
+      "last_seen": "2027-01-01T00:36:02+00:00",
+      "stale": true,
+      "links": [
+        {
+          "source": "FincaRaíz",
+          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-la-selva-cali/194495978"
         }
       ],
       "sources": [
@@ -6074,34 +6074,6 @@
       "source_count": 1
     },
     {
-      "id": "74795035481419f7",
-      "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-valle-del-lili-cali/194515934",
-      "title": "Black Black BIENCO SAS $ 2.350.000 Apartamento en Cali, Valle del cauca Publicado hace 1 mes 2 Habs. 2 Baños 55 m² Apartamento en arriendo en valle de",
-      "description": "Black Black BIENCO SAS $ 2.350.000 Apartamento en Cali, Valle del cauca Publicado hace 1 mes 2 Habs. 2 Baños 55 m² Apartamento en arriendo en valle del lili, cali web : 128285 SE ARRIENDA HERMOSO APARTAMENTO AMOBLADO, EN CONJUNTO RESIDENCIAL FORTEMADEIRO, ubicado en el séptimo piso con ascensor, valle del Lili, ideal para quienes buscan comodidad, tranquilidad y una excelente ubicación. Cuenta con dos habitaciones, una con clóset, siendo la principal con baño privado , Dispone de una amplia sala-comedor con excelen",
-      "property_type": "Apartamento",
-      "zone": "Valle del Lili",
-      "macro_zone": "Sur",
-      "price": 2350000,
-      "bedrooms": null,
-      "bathrooms": 2,
-      "area_m2": 55,
-      "parking": null,
-      "first_seen": "2026-12-16T01:12:19+00:00",
-      "last_seen": "2026-12-30T21:24:25+00:00",
-      "stale": true,
-      "links": [
-        {
-          "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-valle-del-lili-cali/194515934"
-        }
-      ],
-      "sources": [
-        "FincaRaíz"
-      ],
-      "source_count": 1
-    },
-    {
       "id": "05a13551247ef1fe",
       "source": "FincaRaíz",
       "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-el-refugio-cali/194752632",
@@ -6186,26 +6158,26 @@
       "source_count": 1
     },
     {
-      "id": "8471a75e5c4bf7af",
+      "id": "dd0d52ef744f47f1",
       "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-el-ingenio-cali/194742161",
-      "title": "Black Black BIENCO SAS $ 2.600.000 Apartamento en Cali, Valle del cauca Publicado hace 16 días 3 Habs. 3 Baños 94 m² Apartamento en arriendo en el ing",
-      "description": "Black Black BIENCO SAS $ 2.600.000 Apartamento en Cali, Valle del cauca Publicado hace 16 días 3 Habs. 3 Baños 94 m² Apartamento en arriendo en el ingenio, cali WEB 129006 Bienco arrienda hermoso apartamento ubicado en el sur de la ciudad, en un sector estratégico barrio el ingenio que combina comodidad, seguridad y fácil acceso a todo lo que usted y su familia necesitan. El conjunto residencial cuenta con vigilancia privada las 24 horas, piscina, amplias zonas verdes y parqueadero propio doble, brindando espacios ",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-chipichape-cali/193893489",
+      "title": "Black Black INCASA INMOBILIARIA NC- GROUP SAS $ 2.750.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 6 meses 2 Habs.",
+      "description": "Black Black INCASA INMOBILIARIA NC- GROUP SAS $ 2.750.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 6 meses 2 Habs. 2 Baños 49 m² Apartamento en arriendo en chipichape, cali Apartamento de 49 m² ubicado en piso medio al norte de Cali. Cuenta con una habitación con baño, una 2.ª habitación mediana para cuarto de estudio o televisión, sala, balcón, baño social con ducha, cocina integral y zona de lavado. Además, ofrece un parqueadero y un depósito. *** Contactar Llamar Whatsapp",
       "property_type": "Apartamento",
-      "zone": "El Ingenio",
-      "macro_zone": "Sur",
-      "price": 2600000,
+      "zone": "Chipichape",
+      "macro_zone": "Norte",
+      "price": 2750000,
       "bedrooms": null,
-      "bathrooms": 3,
-      "area_m2": 94,
+      "bathrooms": 2,
+      "area_m2": 49,
       "parking": null,
-      "first_seen": "2026-12-16T21:44:36+00:00",
-      "last_seen": "2026-12-30T21:24:25+00:00",
+      "first_seen": "2026-12-25T03:07:32+00:00",
+      "last_seen": "2027-01-01T00:36:02+00:00",
       "stale": true,
       "links": [
         {
           "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-el-ingenio-cali/194742161"
+          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-chipichape-cali/193893489"
         }
       ],
       "sources": [
@@ -6234,6 +6206,34 @@
         {
           "source": "FincaRaíz",
           "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-las-vegas-de-comfandi-cali/194687759"
+        }
+      ],
+      "sources": [
+        "FincaRaíz"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "43f5e38255ab26ff",
+      "source": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-valle-del-lili-cali/194737741",
+      "title": "Black Black Tinmo Agencia Inmobiliaria Digital $ 3.000.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 19 días 2 Habs.",
+      "description": "Black Black Tinmo Agencia Inmobiliaria Digital $ 3.000.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 19 días 2 Habs. 2 Baños 75 m² Apartamento en arriendo en valle del lili, cali APARTAMENTO EN ALQUILER, C.R TITANIO, VALLE DEL LILI Moderno Apartamento para estrenar, ubicado en el piso 12 con hermosa vista exterior en uno de los conjuntos más completos del sur de Cali, 2 amplias alcobas. La habitación principal cuenta con baño privado y vestier; además, dispone de un espacio versáti",
+      "property_type": "Apartamento",
+      "zone": "Valle del Lili",
+      "macro_zone": "Sur",
+      "price": 3000000,
+      "bedrooms": null,
+      "bathrooms": 2,
+      "area_m2": 75,
+      "parking": 1,
+      "first_seen": "2026-12-31T02:42:49+00:00",
+      "last_seen": "2027-01-01T00:36:02+00:00",
+      "stale": true,
+      "links": [
+        {
+          "source": "FincaRaíz",
+          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-valle-del-lili-cali/194737741"
         }
       ],
       "sources": [
@@ -6318,6 +6318,34 @@
         {
           "source": "FincaRaíz",
           "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-valle-del-lili-cali/194736235"
+        }
+      ],
+      "sources": [
+        "FincaRaíz"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "8ebbe3d158e134ae",
+      "source": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-flora-industrial-cali/194687323",
+      "title": "Black Black INCASA INMOBILIARIA NC- GROUP SAS $ 3.300.000 Apartamento en Cali, Valle del cauca Publicado hace 1 mes 3 Habs. 2 Baños 90 m² Apartamento",
+      "description": "Black Black INCASA INMOBILIARIA NC- GROUP SAS $ 3.300.000 Apartamento en Cali, Valle del cauca Publicado hace 1 mes 3 Habs. 2 Baños 90 m² Apartamento en arriendo en flora industrial, cali Se arrienda espectacular apartamento en el barrio La Flora, con un área de 90 m², ubicado en un piso alto. Cuenta con 3 alcobas, 2 baños, amplia sala-comedor, balcón, cocina integral y zona de oficios. Dispone de parqueadero propio cubierto. El conjunto residencial ofrece excelentes zonas comunes, como piscinas, salón social, jueg",
+      "property_type": "Apartamento",
+      "zone": "La Flora",
+      "macro_zone": "Norte",
+      "price": 3300000,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "area_m2": 90,
+      "parking": null,
+      "first_seen": "2026-12-29T18:01:15+00:00",
+      "last_seen": "2027-01-01T00:36:02+00:00",
+      "stale": true,
+      "links": [
+        {
+          "source": "FincaRaíz",
+          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-flora-industrial-cali/194687323"
         }
       ],
       "sources": [
@@ -6438,34 +6466,6 @@
       "source_count": 1
     },
     {
-      "id": "457a082cb080b87e",
-      "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-juanambu-cali/194543534",
-      "title": "Black Black TATIANA QUINTERO $ 3.980.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 1 mes 3 Habs. 2 Baños 126 m² Apar",
-      "description": "Black Black TATIANA QUINTERO $ 3.980.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 1 mes 3 Habs. 2 Baños 126 m² Apartamento en arriendo en juanambu, cali ARRIENDO Canon: $3.980.000 Metros Cuadrados: 126 Estrato: 5 Cuartos: 3 Cuartos de baño: 2 Arriendo Apartamento en Juanambu de 126m2 , en cuarto piso con ascensor, distribuido así: cocina integral, zona de ropas independiente, habitación de servicio, sala-comedor, 3 habitaciones, la principal con baño, baño social, parqueadero para",
-      "property_type": "Apartamento",
-      "zone": "Juanambú",
-      "macro_zone": "Norte",
-      "price": 3980000,
-      "bedrooms": 3,
-      "bathrooms": 2,
-      "area_m2": 126,
-      "parking": null,
-      "first_seen": "2026-12-04T08:37:43+00:00",
-      "last_seen": "2026-12-30T21:24:25+00:00",
-      "stale": true,
-      "links": [
-        {
-          "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-juanambu-cali/194543534"
-        }
-      ],
-      "sources": [
-        "FincaRaíz"
-      ],
-      "source_count": 1
-    },
-    {
       "id": "4efa2de5b8436ba1",
       "source": "FincaRaíz",
       "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-la-arboleda-cali/194702271",
@@ -6486,6 +6486,34 @@
         {
           "source": "FincaRaíz",
           "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-la-arboleda-cali/194702271"
+        }
+      ],
+      "sources": [
+        "FincaRaíz"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "01edc5751dc0bf60",
+      "source": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cristales-cali/194656854",
+      "title": "Black Black Metric Inmobiliaria $ 4.000.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 1 mes 2 Habs. 2 Baños 88 m² Ap",
+      "description": "Black Black Metric Inmobiliaria $ 4.000.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 1 mes 2 Habs. 2 Baños 88 m² Apartamento en arriendo en cristales, cali Lindísimo apartamento para estrenar, ubicado en piso alto, en exclusivo condominio del tradicional barrio Santa Isabel, en pleno corazón de la zona médica de Cali. Un espacio moderno, iluminado y con una agradable orientación hacia el sol de la mañana. Área: 88,26 m² Distribución: * Sala comedor con acceso al balcón. * Cocina a",
+      "property_type": "Apartamento",
+      "zone": "Cristales",
+      "macro_zone": "Oeste",
+      "price": 4000000,
+      "bedrooms": null,
+      "bathrooms": 2,
+      "area_m2": 88,
+      "parking": null,
+      "first_seen": "2026-12-31T02:42:49+00:00",
+      "last_seen": "2027-01-01T00:36:02+00:00",
+      "stale": true,
+      "links": [
+        {
+          "source": "FincaRaíz",
+          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cristales-cali/194656854"
         }
       ],
       "sources": [
@@ -6522,54 +6550,26 @@
       "source_count": 1
     },
     {
-      "id": "7246f1ae472ad454",
+      "id": "1d0f72c20c222c4c",
       "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-ciudad-jardin-cali/194569375",
-      "title": "Oportunidad Black Black María Elena Losada Giraldo $ 4.100.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 1 mes 2 Hab",
-      "description": "Oportunidad Black Black María Elena Losada Giraldo $ 4.100.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 1 mes 2 Habs. 2 Baños 90 m² Apartamento en arriendo en ciudad jardin, cali Descubra la oportunidad de vivir en un luminoso y moderno apartamento en arriendo, ubicado en la prestigiosa zona de Ciudad Jardín, Cali, Valle del Cauca. Esta propiedad, con una antigüedad de entre 1 año, ofrece un estilo de vida contemporáneo y funcional, ideal para quienes buscan comodidad y serenidad ",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-granada-cali/194753462",
+      "title": "Apartamento en Arriendo en Granada, Cali",
+      "description": "Plusag SAS Inmobiliaria $ 4.300.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 15 días 4 Habs. 4 Baños 178 m² Apartamento en arriendo en granada, cali Eleva tu estilo de vida en el corazón de Granada, uno de los sectores más exclusivos y vibrantes de Cali. Por un canon mensual de $4.300.000, este sofisticado apartamento de lujo te ofrece la versatilidad de elegirlo completamente amoblado o sin amoblar, adaptándose perfectamente a tu ritmo de vida y preferencias. Desde el momento en ",
       "property_type": "Apartamento",
-      "zone": "Ciudad Jardín",
-      "macro_zone": "Sur",
-      "price": 4100000,
-      "bedrooms": 2,
-      "bathrooms": 2,
-      "area_m2": 90,
-      "parking": 2,
-      "first_seen": "2026-12-20T00:58:09+00:00",
-      "last_seen": "2026-12-30T21:24:25+00:00",
-      "stale": true,
-      "links": [
-        {
-          "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-ciudad-jardin-cali/194569375"
-        }
-      ],
-      "sources": [
-        "FincaRaíz"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "a9db01112122622e",
-      "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bochalema-cali/194490974",
-      "title": "Apartamento en Arriendo en Bochalema, Cali",
-      "description": "BIENES Y SOLUCIONES $ 4.500.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 1 mes 2 Habs. 3 Baños 115 m² Apartamento en arriendo en bochalema, cali Descubra la oportunidad de estrenar un apartamento moderno, amplio y con todas las comodidades en el exclusivo sector de Valle de Lili, Cali. Este inmueble de 100 metros cuadrados ha sido diseñado para ofrecer un espacio acogedor y funcional para usted y su familia. El corazón de este hogar es su cocina, equipada con una hermosa barra est",
-      "property_type": "Apartamento",
-      "zone": "Bochalema",
-      "macro_zone": "Sur",
-      "price": 4500000,
+      "zone": "Granada",
+      "macro_zone": "Norte",
+      "price": 4300000,
       "bedrooms": null,
-      "bathrooms": 3,
-      "area_m2": 115,
+      "bathrooms": 4,
+      "area_m2": 178,
       "parking": null,
-      "first_seen": "2026-12-18T06:35:59+00:00",
-      "last_seen": "2026-12-30T21:24:25+00:00",
+      "first_seen": "2026-12-31T02:42:49+00:00",
+      "last_seen": "2027-01-01T00:36:02+00:00",
       "stale": true,
       "links": [
         {
           "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-bochalema-cali/194490974"
+          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-granada-cali/194753462"
         }
       ],
       "sources": [
@@ -6662,34 +6662,6 @@
       "source_count": 1
     },
     {
-      "id": "458db812aa5594db",
-      "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-versalles-cali/194357099",
-      "title": "Black Black BIENCO SAS $ 4.500.000 Apartamento en Cali, Valle del cauca Publicado hace 2 meses 3 Habs. 3 Baños 170 m² Apartamento en arriendo en versa",
-      "description": "Black Black BIENCO SAS $ 4.500.000 Apartamento en Cali, Valle del cauca Publicado hace 2 meses 3 Habs. 3 Baños 170 m² Apartamento en arriendo en versalles, cali Cod 128151 Bienco alquila hermoso apartamento piso 2 con ascensor ubicado al Norte de Cali. Consta de amplia sala comedor con terraza que le brinda iluminación y ventilación natural,baño social, cocina integral con mobiliarios de almacenamiento, habitación de servicio con baño privado, 3 habitaciones con closet la principal con baño privado,área de oficios ",
-      "property_type": "Apartamento",
-      "zone": "Versalles",
-      "macro_zone": "Norte",
-      "price": 4500000,
-      "bedrooms": 3,
-      "bathrooms": 3,
-      "area_m2": 170,
-      "parking": null,
-      "first_seen": "2026-12-16T01:12:19+00:00",
-      "last_seen": "2026-12-30T21:24:25+00:00",
-      "stale": true,
-      "links": [
-        {
-          "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-versalles-cali/194357099"
-        }
-      ],
-      "sources": [
-        "FincaRaíz"
-      ],
-      "source_count": 1
-    },
-    {
       "id": "4071daa487be2777",
       "source": "FincaRaíz",
       "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-ciudad-jardin-cali/194552817",
@@ -6774,6 +6746,34 @@
       "source_count": 1
     },
     {
+      "id": "c798d2cb639b93c9",
+      "source": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cartagena-de-indias-cali/193419677",
+      "title": "Black Black ALFA FINCA RAIZ INMOBILIARIA SAS $ 5.000.000 + $ 1.020.000 admin Apartamento en Cali, Valle del cauca Publicado hace 10 meses 3 Habs. 2 Ba",
+      "description": "Black Black ALFA FINCA RAIZ INMOBILIARIA SAS $ 5.000.000 + $ 1.020.000 admin Apartamento en Cali, Valle del cauca Publicado hace 10 meses 3 Habs. 2 Baños 110 m² Apartamento en arriendo en cartagena de indias, cali LM - Se alquila apartamento en Cartegena de Indias en Sector Los Morros, segundo piso con tres habitaciones, dos baños, cocina integral. zona de oficios, balcon con vista interna y externa, parqueadero, edificio con politicas familiariares - no alquiler turistico, contrato 6 meses, amoblado. No incluye se",
+      "property_type": "Apartamento",
+      "zone": "Cali (zona por confirmar)",
+      "macro_zone": "Otra zona de Cali",
+      "price": 5000000,
+      "bedrooms": null,
+      "bathrooms": 2,
+      "area_m2": 110,
+      "parking": null,
+      "first_seen": "2026-12-21T08:55:21+00:00",
+      "last_seen": "2027-01-01T00:36:02+00:00",
+      "stale": true,
+      "links": [
+        {
+          "source": "FincaRaíz",
+          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cartagena-de-indias-cali/193419677"
+        }
+      ],
+      "sources": [
+        "FincaRaíz"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "e68fb9a38530dbfc",
       "source": "FincaRaíz",
       "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-pance-alto-cali/194566221",
@@ -6830,26 +6830,26 @@
       "source_count": 1
     },
     {
-      "id": "a9a62456ef435d73",
+      "id": "ead55ff89ee77f92",
       "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-santa-monica-cali/194635606",
-      "title": "Black Black URIBIENES $ 5.500.000 Apartamento en Cali, Valle del cauca Publicado hace 1 mes 1 Hab 2 Baños 88 m² Apartamento en arriendo en santa monic",
-      "description": "Black Black URIBIENES $ 5.500.000 Apartamento en Cali, Valle del cauca Publicado hace 1 mes 1 Hab 2 Baños 88 m² Apartamento en arriendo en santa monica, cali web: 220439 ¡Vive la exclusividad en Trialto Santa Mónica residencial, norte de Cali! Este moderno apartamento de lujo ofrece amplios espacios iluminados, cocina integral abierta de diseño, sala-comedor con balcón panorámico, zona de ropas independiente y parqueadero privado cubierto. Disfruta amenidades tipo club: piscina, gimnasio equipado, sauna, turco, sal",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-ciudad-jardin-cali/194748415",
+      "title": "Bajó de precio Black Black BIENCO SAS $ 5.500.000 Apartamento en Cali, Valle del cauca Publicado hace 16 días 3 Habs. 3 Baños 160 m² Apartamento en ar",
+      "description": "Bajó de precio Black Black BIENCO SAS $ 5.500.000 Apartamento en Cali, Valle del cauca Publicado hace 16 días 3 Habs. 3 Baños 160 m² Apartamento en arriendo en ciudad jardin, cali Codigo web 129293 Bienco alquila Apartamento en exclusivo barrio de ciudad jardin, ubicado en 4to piso con ascensor y con aproximadamente 160 m², ideal para quienes buscan amplitud, comodidad y excelentes espacios. Cuenta con amplia sala-comedor con acceso a balcón, cocina integral con acabados modernos, baño social, zona de oficios, Disp",
       "property_type": "Apartamento",
-      "zone": "Santa Mónica",
-      "macro_zone": "Norte",
+      "zone": "Ciudad Jardín",
+      "macro_zone": "Sur",
       "price": 5500000,
-      "bedrooms": 1,
-      "bathrooms": 2,
-      "area_m2": 88,
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "area_m2": 160,
       "parking": null,
-      "first_seen": "2026-12-30T06:28:17+00:00",
-      "last_seen": "2026-12-30T21:24:25+00:00",
+      "first_seen": "2026-12-16T21:44:36+00:00",
+      "last_seen": "2027-01-01T00:36:02+00:00",
       "stale": true,
       "links": [
         {
           "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-santa-monica-cali/194635606"
+          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-ciudad-jardin-cali/194748415"
         }
       ],
       "sources": [
@@ -6906,62 +6906,6 @@
         {
           "source": "FincaRaíz",
           "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-pance-cali/194663226"
-        }
-      ],
-      "sources": [
-        "FincaRaíz"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "1a6b794decd8f28b",
-      "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-santa-teresita-cali/194423347",
-      "title": "Negociable Black Black Mafer Gracia $ 6.200.000 + $ 1.800.000 admin Apartamento en Cali, Valle del cauca Publicado hace 2 meses 6 Habs. 7 Baños 270 m²",
-      "description": "Negociable Black Black Mafer Gracia $ 6.200.000 + $ 1.800.000 admin Apartamento en Cali, Valle del cauca Publicado hace 2 meses 6 Habs. 7 Baños 270 m² Apartamento en arriendo en santa teresita, cali Alquilo amplio apartamento canon $6'200.000 mas $1'800.000 de admon , funcional con 4 habitaciones principales todas con baño y closet, la principal con dos vestiers , tiene un area de 270 metros , muy bien ubicado en el barrio Santa Teresita, en el oeste de la ciudad, cada baño social para visitas, Amplio balcón que pr",
-      "property_type": "Apartamento",
-      "zone": "Santa Teresita",
-      "macro_zone": "Oeste",
-      "price": 6200000,
-      "bedrooms": 4,
-      "bathrooms": 7,
-      "area_m2": 270,
-      "parking": null,
-      "first_seen": "2026-10-19T21:03:09+00:00",
-      "last_seen": "2026-12-30T21:24:25+00:00",
-      "stale": true,
-      "links": [
-        {
-          "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-santa-teresita-cali/194423347"
-        }
-      ],
-      "sources": [
-        "FincaRaíz"
-      ],
-      "source_count": 1
-    },
-    {
-      "id": "b7b8c79c6c1b6045",
-      "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-juanambu-cali/194369526",
-      "title": "Black Black CONCRETAR INMOBILIARIA SAS $ 6.900.000 Apartamento en Cali, Valle del cauca Publicado hace 2 meses 4 Habs. 5 Baños 227 m² Apartamento en a",
-      "description": "Black Black CONCRETAR INMOBILIARIA SAS $ 6.900.000 Apartamento en Cali, Valle del cauca Publicado hace 2 meses 4 Habs. 5 Baños 227 m² Apartamento en arriendo en juanambu, cali Descubra este hermoso apartamento en el codiciado barrio Juanambu, una de las zonas más exclusivas de la ciudad. Con un generoso área de 227 m², este inmueble se encuentra en el cuarto piso de un edificio moderno con ascensor, ofreciendo una distribución ideal para el confort familiar. Cuenta con cuatro amplias alcobas, cada una dotada de air",
-      "property_type": "Apartamento",
-      "zone": "Juanambú",
-      "macro_zone": "Norte",
-      "price": 6900000,
-      "bedrooms": null,
-      "bathrooms": 5,
-      "area_m2": 227,
-      "parking": null,
-      "first_seen": "2026-12-07T21:54:46+00:00",
-      "last_seen": "2026-12-30T21:24:25+00:00",
-      "stale": true,
-      "links": [
-        {
-          "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-juanambu-cali/194369526"
         }
       ],
       "sources": [
@@ -7194,6 +7138,34 @@
       "source_count": 1
     },
     {
+      "id": "fa7391180271072f",
+      "source": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cali/193824492",
+      "title": "Black Black SEBASTIAN ESCOBAR $ 9.000.000 Apartamento en Cali, Valle del cauca Publicado hace 6 meses 4 Habs. 4 Baños 700 m² Apartamento en arriendo e",
+      "description": "Black Black SEBASTIAN ESCOBAR $ 9.000.000 Apartamento en Cali, Valle del cauca Publicado hace 6 meses 4 Habs. 4 Baños 700 m² Apartamento en arriendo en cali Penthouse en Venta o Alquiler – Oeste de Cali, Barrio Santa Teresita Ubicación privilegiada: Calle 6 Oeste No. 1C-25, Edificio Los Cristales del Río I, barrio Santa Teresita, una de las zonas más exclusivas y valorizadas del Oeste de Cali. La propiedad se encuentra estratégicamente ubicada detrás de la Librería Nacional de Santa Teresita, muy cerca de la Avenid",
+      "property_type": "Apartamento",
+      "zone": "Cristales",
+      "macro_zone": "Oeste",
+      "price": 9000000,
+      "bedrooms": null,
+      "bathrooms": 4,
+      "area_m2": 700,
+      "parking": null,
+      "first_seen": "2026-12-29T09:36:50+00:00",
+      "last_seen": "2027-01-01T00:36:02+00:00",
+      "stale": true,
+      "links": [
+        {
+          "source": "FincaRaíz",
+          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cali/193824492"
+        }
+      ],
+      "sources": [
+        "FincaRaíz"
+      ],
+      "source_count": 1
+    },
+    {
       "id": "f45fff81b75263ad",
       "source": "FincaRaíz",
       "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-normandia-cali/194624214",
@@ -7214,6 +7186,34 @@
         {
           "source": "FincaRaíz",
           "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-normandia-cali/194624214"
+        }
+      ],
+      "sources": [
+        "FincaRaíz"
+      ],
+      "source_count": 1
+    },
+    {
+      "id": "a512d3d4005437ed",
+      "source": "FincaRaíz",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-ciudad-jardin-cali/194076806",
+      "title": "Bajó de precio Black Black Maria Carolina Andrade $ 9.500.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 4 meses 3 Ha",
+      "description": "Bajó de precio Black Black Maria Carolina Andrade $ 9.500.000 Administración incluida Apartamento en Cali, Valle del cauca Publicado hace 4 meses 3 Habs. 5 Baños 231 m² Apartamento en arriendo en ciudad jardin, cali En uno de los condominios más privilegiados del sur de Cali, este apto de 231 mts con una vista maravillosa cuenta con Sala comedor integrada a la terraza principal haciendo más amplio los espacios; Cocina abierta, Baño social, Sala de TV, y Estudio. Sus Tres habitaciones son muy iluminadas y todas tien",
+      "property_type": "Apartamento",
+      "zone": "Ciudad Jardín",
+      "macro_zone": "Sur",
+      "price": 9500000,
+      "bedrooms": null,
+      "bathrooms": 5,
+      "area_m2": 231,
+      "parking": 3,
+      "first_seen": "2026-11-23T21:26:04+00:00",
+      "last_seen": "2027-01-01T00:36:02+00:00",
+      "stale": true,
+      "links": [
+        {
+          "source": "FincaRaíz",
+          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-ciudad-jardin-cali/194076806"
         }
       ],
       "sources": [
@@ -7250,26 +7250,26 @@
       "source_count": 1
     },
     {
-      "id": "69e132487e5090ac",
+      "id": "e47a75e50b5545d7",
       "source": "FincaRaíz",
-      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-juanambu-cali/194527947",
-      "title": "Black Black Metric Inmobiliaria $ 14.500.000 + $ 4.500.000 admin Apartamento en Cali, Valle del cauca Publicado hace 1 mes 4 Habs. 5 Baños 720 m² Apar",
-      "description": "Black Black Metric Inmobiliaria $ 14.500.000 + $ 4.500.000 admin Apartamento en Cali, Valle del cauca Publicado hace 1 mes 4 Habs. 5 Baños 720 m² Apartamento en arriendo en juanambu, cali Disponible para entrega a partir del 5 de enero 2027. Semi AMOBLADO. Lujoso Penthouse ubicado cerca del corazón de la vida nocturna de Cali, restaurantes, bares y centros comerciales. Con mas de 700 m2 distribuidos en 3 niveles ofrece diferentes ambientes, terraza privada tipo Zen, jacuzzi, turco, gimnasio, deck flotante, además d",
+      "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cristales-cali/194518231",
+      "title": "Black Black RENTA INMOBILIARIA S.A.S. $ 12.500.000 Apartamento en Cali, Valle del cauca Publicado hace 1 mes 3 Habs. 4 Baños 400 m² Apartamento en arr",
+      "description": "Black Black RENTA INMOBILIARIA S.A.S. $ 12.500.000 Apartamento en Cali, Valle del cauca Publicado hace 1 mes 3 Habs. 4 Baños 400 m² Apartamento en arriendo en cristales, cali Tipo de Inmueble: Penthouse Tríplex Ubicación: Cristales Área Total: 400 m² Niveles: 3 pisos DISTRIBUCIÓN Y ESPACIOS Habitaciones y Espacios Adaptados: * Habitación principal con walking closet y baño privado (equipado con tina/bañera con vista panorámica, ducha independiente y acabados en mármol). * Habitación de huéspedes. * Oficina / estudi",
       "property_type": "Apartamento",
-      "zone": "Juanambú",
-      "macro_zone": "Norte",
-      "price": 14500000,
+      "zone": "Cristales",
+      "macro_zone": "Oeste",
+      "price": 12500000,
       "bedrooms": null,
-      "bathrooms": 5,
-      "area_m2": 720,
-      "parking": 6,
-      "first_seen": "2026-12-28T06:34:33+00:00",
-      "last_seen": "2026-12-30T21:24:25+00:00",
+      "bathrooms": 4,
+      "area_m2": 400,
+      "parking": null,
+      "first_seen": "2026-12-29T09:36:50+00:00",
+      "last_seen": "2027-01-01T00:36:02+00:00",
       "stale": true,
       "links": [
         {
           "source": "FincaRaíz",
-          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-juanambu-cali/194527947"
+          "url": "https://www.fincaraiz.com.co/apartamento-en-arriendo-en-cristales-cali/194518231"
         }
       ],
       "sources": [
